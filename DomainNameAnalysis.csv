@@ -1,0 +1,383 @@
+S.No,DomainName,HostingServers,isSuspicious?,WebsiteStatus,Owner,hasSSL?,Age,numFlags,riskLevel,SuspicionReasons
+1,maruti.in,"['ns57.domaincontrol.com', 'ns58.domaincontrol.com']",Yes,Not live,Maruti Suzuki India Limited,No,20,7.7,High,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Owner Name similiar to MSIL']"
+2,maruti-suzuki.in,"['ns67.domaincontrol.com', 'ns68.domaincontrol.com']",Yes,Impersonator,Maruti Suzuki India Limited,Yes,20,7.7,High,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Owner Name similiar to MSIL']"
+3,maruti-suzuki.in,"['ns67.domaincontrol.com', 'ns68.domaincontrol.com']",Yes,Impersonator,Maruti Suzuki India Limited,Yes,20,7.7,High,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Owner Name similiar to MSIL']"
+4,maruti.in,"['ns57.domaincontrol.com', 'ns58.domaincontrol.com']",Yes,Not live,Maruti Suzuki India Limited,No,20,7.7,High,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Owner Name similiar to MSIL']"
+5,marutisuzuki.xyz,"['NS35.DOMAINCONTROL.COM', 'NS36.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+6,marutisuzuki.xyz,"['NS35.DOMAINCONTROL.COM', 'NS36.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+7,marutigroup.xyz,"['NS2.DNS-PARKING.COM', 'NS1.DNS-PARKING.COM']",Yes,Impersonator,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+8,marutigroup.xyz,"['NS2.DNS-PARKING.COM', 'NS1.DNS-PARKING.COM']",Yes,Impersonator,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+9,marutienterprise.xyz,"['NS77.DOMAINCONTROL.COM', 'NS78.DOMAINCONTROL.COM']",Yes,Impersonator,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+10,marutienterprise.xyz,"['NS77.DOMAINCONTROL.COM', 'NS78.DOMAINCONTROL.COM']",Yes,Not live,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+11,suzuki-alto.info,"['cora.ns.cloudflare.com', 'kyrie.ns.cloudflare.com']",Yes,Not live,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+12,suzuki-grandvitara.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",Yes,Not live,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+13,suzukitangerang.info,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",Yes,Impersonator,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+14,suzukiya.info,"['launch1.spaceship.net', 'launch2.spaceship.net']",Yes,Not live,Unavailable,No,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+15,suzukiya.info,"['launch1.spaceship.net', 'launch2.spaceship.net']",Yes,Not live,Unavailable,No,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+16,suzukiya.info,"['launch1.spaceship.net', 'launch2.spaceship.net']",Yes,Not live,Unavailable,No,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+17,marutitechnologies.info,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+18,suzukiya.info,"['launch1.spaceship.net', 'launch2.spaceship.net']",Yes,Not live,Unavailable,No,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+19,suzuki-alto.info,"['cora.ns.cloudflare.com', 'kyrie.ns.cloudflare.com']",Yes,Not live,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+20,suzukibogor.info,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",Yes,Impersonator,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+21,suzuki-grandvitara.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",Yes,Not live,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+22,suzukimobil.info,"['ns1.niagahoster.com', 'ns2.niagahoster.com']",Yes,Parked,Unavailable,Yes,3,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+23,suzukimobil.info,"['ns1.niagahoster.com', 'ns2.niagahoster.com']",Yes,Parked,Unavailable,Yes,3,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+24,suzukinjsbandung.info,"['ns1.niagahoster.com', 'ns2.niagahoster.com']",Yes,Impersonator,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+25,suzukinjsbandung.info,"['ns1.niagahoster.com', 'ns2.niagahoster.com']",Yes,Impersonator,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+26,suzukino-shigetaka.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",Yes,Not live,Unavailable,Yes,2,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+27,suzukino-shigetaka.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",Yes,Not live,Unavailable,Yes,2,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+28,suzukipakistan.info,"['ns05.domaincontrol.com', 'ns06.domaincontrol.com']",Yes,Parked,Unavailable,Yes,5,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+29,suzukipakistan.info,"['ns05.domaincontrol.com', 'ns06.domaincontrol.com']",Yes,Parked,Unavailable,Yes,5,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+30,suzukipartsstore.info,"['ns33.domaincontrol.com', 'ns34.domaincontrol.com']",Yes,Parked,Unavailable,Yes,3,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+31,suzukipartsstore.info,"['ns33.domaincontrol.com', 'ns34.domaincontrol.com']",Yes,Parked,Unavailable,Yes,3,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+32,suzuki-digital.info,"['ns33.domaincontrol.com', 'ns34.domaincontrol.com']",Yes,Parked,Unavailable,Yes,3,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+33,suzuki-digital.info,"['ns33.domaincontrol.com', 'ns34.domaincontrol.com']",Yes,Parked,Unavailable,Yes,3,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+34,suzukistellenbosch.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",Yes,Not live,Unavailable,No,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+35,suzukistellenbosch.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",Yes,Not live,Unavailable,No,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+36,suzukitangerang.info,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",Yes,Impersonator,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+37,marutistudio.xyz,"['NS29.DOMAINCONTROL.COM', 'NS30.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+38,marutisuzuki.xyz,"['NS35.DOMAINCONTROL.COM', 'NS36.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+39,marutisports.xyz,"['NS65.DOMAINCONTROL.COM', 'NS66.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+40,marutisports.xyz,"['NS65.DOMAINCONTROL.COM', 'NS66.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+41,marutisuzuki.xyz,"['NS35.DOMAINCONTROL.COM', 'NS36.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+42,suzukiev.info,"['ns3.afternic.com', 'ns4.afternic.com']",Yes,Parked,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+43,marutistudio.xyz,"['NS29.DOMAINCONTROL.COM', 'NS30.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+44,marutisuzuki.info,"['ns47.domaincontrol.com', 'ns48.domaincontrol.com']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+45,marutistudio.info,"['ns47.domaincontrol.com', 'ns48.domaincontrol.com']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+46,marutilicservice.info,"['ns45.domaincontrol.com', 'ns46.domaincontrol.com']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+47,marutiinterntonal.info,"['ns03.domaincontrol.com', 'ns04.domaincontrol.com']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+48,marutienterprise.info,"['kuna1117639.venus.orderbox-dns.com', 'kuna1117639.mercury.orderbox-dns.com']",Yes,Not live,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+49,marutidoorworld.info,"['ns1.heroxhost.com', 'ns2.heroxhost.com']",Yes,Impersonator,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+50,houseofmaruti.info,"['ns47.domaincontrol.com', 'ns48.domaincontrol.com']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+51,marutisuzukicafe.info,"['ns53.domaincontrol.com', 'ns54.domaincontrol.com']",Yes,Parked,Unavailable,Yes,1,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+52,suzukibogor.info,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",Yes,Impersonator,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+53,suzukiev.info,"['ns3.afternic.com', 'ns4.afternic.com']",Yes,Parked,Unavailable,Yes,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+54,suzukicars.info,"['ns1.rasamotor.co', 'ns2.rasamotor.co']",Yes,Not live,Unavailable,No,2,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+55,suzukicars.info,"['ns1.rasamotor.co', 'ns2.rasamotor.co']",Yes,Not live,Unavailable,No,2,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+56,suzuki-grandvitara.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",Yes,Not live,Unavailable,No,0,5.7,Medium,"['Fewer than 3 hosting servers', 'Maruti related content found on website', 'Age is less than 5']"
+57,marutibook.xyz,"['NS-CLOUD-C1.GOOGLEDOMAINS.COM', 'NS-CLOUD-C2.GOOGLEDOMAINS.COM', 'NS-CLOUD-C3.GOOGLEDOMAINS.COM', 'NS-CLOUD-C4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+58,suzukiyuuka.info,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+59,suzukiyuuka.info,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+60,suzukiyuuka.info,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+61,suzukiyuuka.info,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+62,marutibook.xyz,"['NS-CLOUD-C1.GOOGLEDOMAINS.COM', 'NS-CLOUD-C2.GOOGLEDOMAINS.COM', 'NS-CLOUD-C3.GOOGLEDOMAINS.COM', 'NS-CLOUD-C4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+63,marutibook.xyz,"['NS-CLOUD-C1.GOOGLEDOMAINS.COM', 'NS-CLOUD-C2.GOOGLEDOMAINS.COM', 'NS-CLOUD-C3.GOOGLEDOMAINS.COM', 'NS-CLOUD-C4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+64,marutibook.xyz,"['NS-CLOUD-C1.GOOGLEDOMAINS.COM', 'NS-CLOUD-C2.GOOGLEDOMAINS.COM', 'NS-CLOUD-C3.GOOGLEDOMAINS.COM', 'NS-CLOUD-C4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+65,maruti365.xyz,"['NS-CLOUD-A1.GOOGLEDOMAINS.COM', 'NS-CLOUD-A2.GOOGLEDOMAINS.COM', 'NS-CLOUD-A3.GOOGLEDOMAINS.COM', 'NS-CLOUD-A4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+66,maruti365.xyz,"['NS-CLOUD-A1.GOOGLEDOMAINS.COM', 'NS-CLOUD-A2.GOOGLEDOMAINS.COM', 'NS-CLOUD-A3.GOOGLEDOMAINS.COM', 'NS-CLOUD-A4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+67,maruti365.xyz,"['NS-CLOUD-A1.GOOGLEDOMAINS.COM', 'NS-CLOUD-A2.GOOGLEDOMAINS.COM', 'NS-CLOUD-A3.GOOGLEDOMAINS.COM', 'NS-CLOUD-A4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+68,maruti365.xyz,"['NS-CLOUD-A1.GOOGLEDOMAINS.COM', 'NS-CLOUD-A2.GOOGLEDOMAINS.COM', 'NS-CLOUD-A3.GOOGLEDOMAINS.COM', 'NS-CLOUD-A4.GOOGLEDOMAINS.COM']",Yes,Not live,Unavailable,No,5,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+69,suzukivungtau.info,"['ns-a1.tenten.vn', 'ns-a2.tenten.vn', 'ns-a3.tenten.vn']",Yes,Impersonator,Unavailable,Yes,4,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+70,suzukivungtau.info,"['ns-a1.tenten.vn', 'ns-a2.tenten.vn', 'ns-a3.tenten.vn']",Yes,Impersonator,Unavailable,Yes,4,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+71,suzukivungtau.info,"['ns-a1.tenten.vn', 'ns-a2.tenten.vn', 'ns-a3.tenten.vn']",Yes,Impersonator,Unavailable,Yes,4,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+72,suzukiyuuka.info,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+73,suzukiyuuka.info,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+74,suzukilombok.info,"['ns1.rumahweb.com', 'ns2.rumahweb.com', 'ns3.rumahweb.net', 'ns4.rumahweb.net']",Yes,Impersonator,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+75,suzukilombok.info,"['ns1.rumahweb.com', 'ns2.rumahweb.com', 'ns3.rumahweb.net', 'ns4.rumahweb.net']",Yes,Impersonator,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+76,suzukin.info,"['ns-cloud-d1.googledomains.com', 'ns-cloud-d2.googledomains.com', 'ns-cloud-d3.googledomains.com', 'ns-cloud-d4.googledomains.com']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+77,suzukin.info,"['ns-cloud-d1.googledomains.com', 'ns-cloud-d2.googledomains.com', 'ns-cloud-d3.googledomains.com', 'ns-cloud-d4.googledomains.com']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+78,suzukin.info,"['ns-cloud-d1.googledomains.com', 'ns-cloud-d2.googledomains.com', 'ns-cloud-d3.googledomains.com', 'ns-cloud-d4.googledomains.com']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+79,suzukilombok.info,"['ns1.rumahweb.com', 'ns2.rumahweb.com', 'ns3.rumahweb.net', 'ns4.rumahweb.net']",Yes,Impersonator,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+80,suzukilombok.info,"['ns1.rumahweb.com', 'ns2.rumahweb.com', 'ns3.rumahweb.net', 'ns4.rumahweb.net']",Yes,Impersonator,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+81,suzukin.info,"['ns-cloud-d1.googledomains.com', 'ns-cloud-d2.googledomains.com', 'ns-cloud-d3.googledomains.com', 'ns-cloud-d4.googledomains.com']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+82,suzukin.info,"['ns-cloud-d1.googledomains.com', 'ns-cloud-d2.googledomains.com', 'ns-cloud-d3.googledomains.com', 'ns-cloud-d4.googledomains.com']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+83,suzukin.info,"['ns-cloud-d1.googledomains.com', 'ns-cloud-d2.googledomains.com', 'ns-cloud-d3.googledomains.com', 'ns-cloud-d4.googledomains.com']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+84,suzuki1hiko.cosms.info,"['ns-a2.conoha.io', 'ns-a1.conoha.io', 'ns-a3.conoha.io']",Yes,Not live,Unavailable,No,4,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+85,suzuki-shun1.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+86,suzuki-shun1.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+87,suzuki-shun1.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+88,suzuki-shun1.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+89,suzuki-shun1.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,Yes,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+90,suzuki-shunichi.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+91,suzuki-shunichi.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+92,suzuki-shunichi.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+93,suzuki-new-model.info,"['ns-738.awsdns-28.net', 'ns-1716.awsdns-22.co.uk', 'ns-296.awsdns-37.com', 'ns-1237.awsdns-26.org']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+94,suzuki-new-model.info,"['ns-738.awsdns-28.net', 'ns-1716.awsdns-22.co.uk', 'ns-296.awsdns-37.com', 'ns-1237.awsdns-26.org']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+95,suzuki-new-model.info,"['ns-738.awsdns-28.net', 'ns-1716.awsdns-22.co.uk', 'ns-296.awsdns-37.com', 'ns-1237.awsdns-26.org']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+96,suzuki-new-model.info,"['ns-738.awsdns-28.net', 'ns-1716.awsdns-22.co.uk', 'ns-296.awsdns-37.com', 'ns-1237.awsdns-26.org']",Yes,Not live,Unavailable,No,3,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+97,suzuki-shunichi.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+98,suzuki-shunichi.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",Yes,Not live,Unavailable,No,1,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+99,marutiaac.info,"['ns-cloud-b1.googledomains.com', 'ns-cloud-b2.googledomains.com', 'ns-cloud-b3.googledomains.com', 'ns-cloud-b4.googledomains.com']",Yes,Not live,Unavailable,No,2,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+100,maruti.info,"['dns1.bigrock.in', 'dns2.bigrock.in', 'dns3.bigrock.in', 'dns4.bigrock.in']",Yes,Not live,Unavailable,No,0,5.0,Medium,"['Maruti related content found on website', 'Age is less than 5']"
+101,maruti-suzuki.com,"['NS71.DOMAINCONTROL.COM', 'NS72.DOMAINCONTROL.COM']",Yes,Not live,Unavailable,No,25,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+102,ns1.suzukitsmotorcycleparts.info,"['ns1.suzukitsmotorcycleparts.info', 'ns2.suzukitsmotorcycleparts.info']",Yes,Not live,Unavailable,Yes,8,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+103,marutisuzukitruevalue.info,"['ns1.net4india.com', 'ns2.net4india.com']",Yes,Not live,Unavailable,No,8,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+104,ride-suzuki.info,"['ns21.domaincontrol.com', 'ns22.domaincontrol.com']",Yes,Parked,Unavailable,Yes,13,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+105,maruti-suzuki.com,"['NS71.DOMAINCONTROL.COM', 'NS72.DOMAINCONTROL.COM']",Yes,Not live,Unavailable,No,25,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+106,suzuki.info,"['ns1.sedoparking.com', 'ns2.sedoparking.com']",Yes,Not live,Unavailable,Yes,20,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+107,suzuki.info,"['ns1.sedoparking.com', 'ns2.sedoparking.com']",Yes,Not live,Unavailable,Yes,20,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+108,suzuki-motorcycles.info,"['sns121.websitewelcome.com', 'sns122.websitewelcome.com']",Yes,Not live,Unavailable,No,19,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+109,suzuki-motorcycles.info,"['sns121.websitewelcome.com', 'sns122.websitewelcome.com']",Yes,Not live,Unavailable,No,19,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+110,suzuki-sachsen.info,"['shades16.rzone.de', 'docks13.rzone.de']",Yes,Impersonator,Unavailable,Yes,15,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+111,suzuki-sachsen.info,"['shades16.rzone.de', 'docks13.rzone.de']",Yes,Impersonator,Unavailable,Yes,15,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+112,suzuki-sika.info,"['ns6.wixdns.net', 'ns7.wixdns.net']",Yes,Not live,Unavailable,Yes,6,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+113,suzuki-sika.info,"['ns6.wixdns.net', 'ns7.wixdns.net']",Yes,Not live,Unavailable,Yes,6,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+114,suzukicycles.info,"['ns3.worldnic.com', 'ns4.worldnic.com']",Yes,Not live,Unavailable,Yes,24,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+115,suzukicycles.info,"['ns3.worldnic.com', 'ns4.worldnic.com']",Yes,Not live,Unavailable,Yes,24,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+116,suzukiconnect.info,"['ns103.name.cloud.ibm.com', 'ns196.name.cloud.ibm.com']",Yes,Not live,Unavailable,No,7,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+117,suzukiconnect.info,"['ns103.name.cloud.ibm.com', 'ns196.name.cloud.ibm.com']",Yes,Not live,Unavailable,No,7,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+118,suzukiacademyofstrings.info,"['ns77.domaincontrol.com', 'ns78.domaincontrol.com']",Yes,Parked,Unavailable,Yes,14,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+119,suzukiacademyofstrings.info,"['ns77.domaincontrol.com', 'ns78.domaincontrol.com']",Yes,Parked,Unavailable,Yes,14,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+120,suzukiaal.info,"['ns11.domaincontrol.com', 'ns12.domaincontrol.com']",Yes,Parked,Unavailable,Yes,17,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+121,suzukiaal.info,"['ns11.domaincontrol.com', 'ns12.domaincontrol.com']",Yes,Parked,Unavailable,Yes,17,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+122,suzukimiki.info,"['dns02.gmoserver.jp', 'dns01.gmoserver.jp']",Yes,Not live,Unavailable,Yes,14,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+123,suzukiflotta.info,"['ns1.sybell.hu', 'ns2.sybell.hu']",Yes,Impersonator,Unavailable,Yes,6,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+124,suzukiflotta.info,"['ns1.sybell.hu', 'ns2.sybell.hu']",Yes,Impersonator,Unavailable,Yes,6,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+125,lovesuzuki.xyz,"['NS23.DOMAINCONTROL.COM', 'NS24.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,8,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+126,suzukisolo.info,"['ns1.ponorogoweb.com', 'ns2.ponorogoweb.com']",Yes,Not live,Unavailable,No,9,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+127,suzukisolo.info,"['ns1.ponorogoweb.com', 'ns2.ponorogoweb.com']",Yes,Impersonator,Unavailable,Yes,9,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+128,suzukistage.info,"['ns05.domaincontrol.com', 'ns06.domaincontrol.com']",Yes,Parked,Unavailable,Yes,10,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+129,suzukistage.info,"['ns05.domaincontrol.com', 'ns06.domaincontrol.com']",Yes,Parked,Unavailable,Yes,10,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+130,suzukiofwesterville.info,"['roxy.ns.cloudflare.com', 'guss.ns.cloudflare.com']",Yes,Not live,Unavailable,Yes,15,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+131,suzuki-boulevard-c90.info,"['ns07.domaincontrol.com', 'ns08.domaincontrol.com']",Yes,Parked,Unavailable,Yes,16,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+132,suzuki-boulevard-c90.info,"['ns07.domaincontrol.com', 'ns08.domaincontrol.com']",Yes,Parked,Unavailable,Yes,16,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+133,suzukiofwesterville.info,"['roxy.ns.cloudflare.com', 'guss.ns.cloudflare.com']",Yes,Not live,Unavailable,Yes,15,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+134,suzukiportal.info,"['ns1.netway.co.th', 'ns2.netway.co.th']",Yes,Not live,Unavailable,No,9,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+135,suzukiportal.info,"['ns1.netway.co.th', 'ns2.netway.co.th']",Yes,Not live,Unavailable,No,9,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+136,ride-suzuki.info,"['ns21.domaincontrol.com', 'ns22.domaincontrol.com']",Yes,Parked,Unavailable,Yes,13,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+137,suzuki-sekkotsuin.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",Yes,Not live,Unavailable,No,6,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+138,suzukiservice.info,"['ns1.netway.co.th', 'ns2.netway.co.th']",Yes,Impersonator,Unavailable,Yes,11,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+139,suzukiservice.info,"['ns1.netway.co.th', 'ns2.netway.co.th']",Yes,Impersonator,Unavailable,Yes,11,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+140,lovesuzuki.xyz,"['NS23.DOMAINCONTROL.COM', 'NS24.DOMAINCONTROL.COM']",Yes,Parked,Unavailable,Yes,8,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+141,suzukimarine.info,"['ns3.worldnic.com', 'ns4.worldnic.com']",Yes,Not live,Unavailable,Yes,24,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+142,suzukimarine.info,"['ns3.worldnic.com', 'ns4.worldnic.com']",Yes,Not live,Unavailable,Yes,24,4.2,Low,"['Fewer than 3 hosting servers', 'Maruti related content found on website']"
+143,suzukif.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",Yes,Not live,Unavailable,No,6,3.5,Low,['Maruti related content found on website']
+144,suzukicoffee.info,"['ns1.webserver.sg', 'ns2.webserver.sg', 'ns3.webserver.sg']",Yes,Not live,Unavailable,No,24,3.5,Low,['Maruti related content found on website']
+145,suzukif.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",Yes,Not live,Unavailable,No,6,3.5,Low,['Maruti related content found on website']
+146,suzukifinance.info,"['ns2.lloydstsb.co.uk', 'ns4.lloydstsb.com', 'ns5.lloydstsb.net', 'ns6.lloydsbanking.co.uk']",Yes,Not live,Unavailable,No,19,3.5,Low,['Maruti related content found on website']
+147,suzukifinance.info,"['ns2.lloydstsb.co.uk', 'ns4.lloydstsb.com', 'ns5.lloydstsb.net', 'ns6.lloydsbanking.co.uk']",Yes,Not live,Unavailable,No,19,3.5,Low,['Maruti related content found on website']
+148,suzukif.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",Yes,Not live,Unavailable,No,6,3.5,Low,['Maruti related content found on website']
+149,suzukifs.info,"['gns5.ally.com', 'gns6.ally.com', 'gns7.ally.com', 'gns8.ally.com']",Yes,Not live,Unavailable,No,18,3.5,Low,['Maruti related content found on website']
+150,suzukifinance.info,"['ns2.lloydstsb.co.uk', 'ns4.lloydstsb.com', 'ns5.lloydstsb.net', 'ns6.lloydsbanking.co.uk']",Yes,Not live,Unavailable,No,19,3.5,Low,['Maruti related content found on website']
+151,suzukifs.info,"['gns5.ally.com', 'gns6.ally.com', 'gns7.ally.com', 'gns8.ally.com']",Yes,Not live,Unavailable,No,18,3.5,Low,['Maruti related content found on website']
+152,suzukicoffee.info,"['ns1.webserver.sg', 'ns2.webserver.sg', 'ns3.webserver.sg']",Yes,Not live,Unavailable,No,24,3.5,Low,['Maruti related content found on website']
+153,suzukif.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",Yes,Not live,Unavailable,No,6,3.5,Low,['Maruti related content found on website']
+154,ns1.suzuki-grandvitara.info.namesilo.info,"['ns1.dnsowl.com', 'ns2.dnsowl.com', 'ns3.dnsowl.com']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+155,suzuki-tax.info,"['ns-1429.awsdns-50.org', 'ns-59.awsdns-07.com', 'ns-1729.awsdns-24.co.uk', 'ns-828.awsdns-39.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+156,suzuki-tax.info,"['ns-1429.awsdns-50.org', 'ns-59.awsdns-07.com', 'ns-1729.awsdns-24.co.uk', 'ns-828.awsdns-39.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+157,suzuki-tax.info,"['ns-1429.awsdns-50.org', 'ns-59.awsdns-07.com', 'ns-1729.awsdns-24.co.uk', 'ns-828.awsdns-39.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+158,suzuki-tax.info,"['ns-1429.awsdns-50.org', 'ns-59.awsdns-07.com', 'ns-1729.awsdns-24.co.uk', 'ns-828.awsdns-39.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+159,suzukisan.info,"['ns-1346.awsdns-40.org', 'ns-1821.awsdns-35.co.uk', 'ns-25.awsdns-03.com', 'ns-1003.awsdns-61.net']",Yes,Not live,Unavailable,Yes,18,3.5,Low,['Maruti related content found on website']
+160,suzukisan.info,"['ns-1346.awsdns-40.org', 'ns-1821.awsdns-35.co.uk', 'ns-25.awsdns-03.com', 'ns-1003.awsdns-61.net']",Yes,Not live,Unavailable,Yes,18,3.5,Low,['Maruti related content found on website']
+161,suzukisan.info,"['ns-1346.awsdns-40.org', 'ns-1821.awsdns-35.co.uk', 'ns-25.awsdns-03.com', 'ns-1003.awsdns-61.net']",Yes,Not live,Unavailable,Yes,18,3.5,Low,['Maruti related content found on website']
+162,ns2.suzuki-grandvitara.info.namesilo.info,"['ns1.dnsowl.com', 'ns2.dnsowl.com', 'ns3.dnsowl.com']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+163,suzuki-ac.info,"['ns-1140.awsdns-14.org', 'ns-1656.awsdns-15.co.uk', 'ns-384.awsdns-48.com', 'ns-719.awsdns-25.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+164,suzuki-ac.info,"['ns-1140.awsdns-14.org', 'ns-1656.awsdns-15.co.uk', 'ns-384.awsdns-48.com', 'ns-719.awsdns-25.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+165,suzuki-ac.info,"['ns-1140.awsdns-14.org', 'ns-1656.awsdns-15.co.uk', 'ns-384.awsdns-48.com', 'ns-719.awsdns-25.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+166,suzuki-ac.info,"['ns-1140.awsdns-14.org', 'ns-1656.awsdns-15.co.uk', 'ns-384.awsdns-48.com', 'ns-719.awsdns-25.net']",Yes,Not live,Unavailable,No,15,3.5,Low,['Maruti related content found on website']
+167,suzukisan.info,"['ns-1346.awsdns-40.org', 'ns-1821.awsdns-35.co.uk', 'ns-25.awsdns-03.com', 'ns-1003.awsdns-61.net']",Yes,Not live,Unavailable,Yes,18,3.5,Low,['Maruti related content found on website']
+168,suzukifs.info,"['gns5.ally.com', 'gns6.ally.com', 'gns7.ally.com', 'gns8.ally.com']",Yes,Not live,Unavailable,No,18,3.5,Low,['Maruti related content found on website']
+169,suzukicoffee.info,"['ns1.webserver.sg', 'ns2.webserver.sg', 'ns3.webserver.sg']",Yes,Not live,Unavailable,No,24,3.5,Low,['Maruti related content found on website']
+170,suzukifinance.info,"['ns2.lloydstsb.co.uk', 'ns4.lloydstsb.com', 'ns5.lloydstsb.net', 'ns6.lloydsbanking.co.uk']",Yes,Not live,Unavailable,No,19,3.5,Low,['Maruti related content found on website']
+171,suzukifs.info,"['gns5.ally.com', 'gns6.ally.com', 'gns7.ally.com', 'gns8.ally.com']",Yes,Not live,Unavailable,No,18,3.5,Low,['Maruti related content found on website']
+172,suzukikaikei.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,2,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+173,suzukiindustry.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+174,suzuki-glass.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+175,suzukikaikei.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,2,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+176,suzukiindustry.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+177,suzukisemarang.info,"['dns2.namecheaphosting.com', 'dns1.namecheaphosting.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+178,suzukischool.info,"['ns4.wixdns.net', 'ns5.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+179,suzukishinbunten.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+180,suzukischool.info,"['ns4.wixdns.net', 'ns5.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+181,suzukishinbunten.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+182,suzukisv1000.info,"['ns1.badgerdns.com', 'ns2.badgerdns.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+183,delhi-maruti-643568360.click,"['ns16.abovedomains.com', 'ns15.abovedomains.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+184,delhi-maruti-643568360.click,"['ns16.abovedomains.com', 'ns15.abovedomains.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+185,marutinesu.xyz,"['DNS1.ONAMAE.COM', 'DNS2.ONAMAE.COM']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+186,suzukioutboard.info,"['ns39.worldnic.com', 'ns40.worldnic.com']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+187,suzukipg.info,"['wesley.ns.cloudflare.com', 'zita.ns.cloudflare.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+188,suzukipg.info,"['wesley.ns.cloudflare.com', 'zita.ns.cloudflare.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+189,suzuki-hospital.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+190,suzukisarashi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+191,suzuki-glass.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+192,suzukibali.info,"['ns1.dns-expired.com', 'ns2.dns-expired.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+193,suzukibali.info,"['ns1.dns-expired.com', 'ns2.dns-expired.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+194,suzuki-naika-clinic.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+195,suzuki-naika-clinic.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+196,suzukicamera.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+197,suzukicamera.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+198,suzukiakio.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",No,Irrelevant,Unavailable,Yes,5,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+199,suzukiakio.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",No,Irrelevant,Unavailable,Yes,5,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+200,suzukipiano.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+201,suzukishiho.info,"['ns-rs1.gmoserver.jp', 'ns-rs2.gmoserver.jp']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+202,suzukisv1000.info,"['ns1.badgerdns.com', 'ns2.badgerdns.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+203,marutikumar.xyz,"['NS1.DNS-EXPIRED.COM', 'NS2.DNS-EXPIRED.COM']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+204,delhi-maruti-643568360.click,"['ns16.abovedomains.com', 'ns15.abovedomains.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+205,suzukishiho.info,"['ns-rs1.gmoserver.jp', 'ns-rs2.gmoserver.jp']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+206,suzukisemarang.info,"['dns2.namecheaphosting.com', 'dns1.namecheaphosting.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+207,suzukiseikei.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,No,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+208,suzukiseikei.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+209,suzuki4dfc.info,"['darl.ns.cloudflare.com', 'rosa.ns.cloudflare.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+210,suzuki-tatamiten.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+211,suzuki-tatamiten.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+212,suzuki-zeirishi.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+213,suzuki-zeirishi.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+214,suzuki4dfc.info,"['darl.ns.cloudflare.com', 'rosa.ns.cloudflare.com']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+215,marutikumar.xyz,"['NS1.DNS-EXPIRED.COM', 'NS2.DNS-EXPIRED.COM']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+216,suzuki-mokuzai.info,"['ns9.wixdns.net', 'ns8.wixdns.net']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+217,suzuki-mokuzai.info,"['ns9.wixdns.net', 'ns8.wixdns.net']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+218,suzuki-seikeigeka.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+219,suzuki-shika-iin.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,2,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+220,suzukipaint.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+221,suzukisarashi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,1,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+222,suzuki-c.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,2,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+223,suzuki-c.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,2,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+224,suzuki-clinic.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+225,suzuki-clinic.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+226,suzuki-hospital.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+227,suzukioutboard.info,"['ns39.worldnic.com', 'ns40.worldnic.com']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+228,suzukipaint.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,4,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+229,suzukipiano.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+230,delhi-maruti-643568360.click,"['ns16.abovedomains.com', 'ns15.abovedomains.com']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+231,suzuki-shika-iin.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,2,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+232,suzuki-seikeigeka.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",No,Irrelevant,Unavailable,Yes,3,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+233,marutinesu.xyz,"['DNS1.ONAMAE.COM', 'DNS2.ONAMAE.COM']",No,Irrelevant,Unavailable,Yes,0,2.2,Safe,"['Fewer than 3 hosting servers', 'Age is less than 5']"
+234,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+235,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+236,suzukimotorcycle.info,"['ns-1050.awsdns-03.org', 'ns-436.awsdns-54.com', 'ns-811.awsdns-37.net', 'ns-1742.awsdns-25.co.uk']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+237,suzukimotorcycle.info,"['ns-1050.awsdns-03.org', 'ns-436.awsdns-54.com', 'ns-811.awsdns-37.net', 'ns-1742.awsdns-25.co.uk']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+238,suzukimf.info,"['ns1027.ui-dns.biz', 'ns1077.ui-dns.org', 'ns1086.ui-dns.com', 'ns1115.ui-dns.de']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+239,suzukimotorcycle.info,"['ns-1050.awsdns-03.org', 'ns-436.awsdns-54.com', 'ns-811.awsdns-37.net', 'ns-1742.awsdns-25.co.uk']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+240,suzuki-ent.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+241,suzuki-ent.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+242,suzuki-ent.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+243,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+244,suzuki-ent.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+245,suzukitomoko.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+246,suzuki-ent.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+247,suzukitomoko.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+248,suzukitomoko.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+249,suzukitomoko.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+250,suzukiyui.info,"['ns2.star-domain.jp', 'ns1.star-domain.jp', 'ns3.star-domain.jp']",No,Irrelevant,Unavailable,Yes,3,1.5,Safe,['Age is less than 5']
+251,suzukilab.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,2,1.5,Safe,['Age is less than 5']
+252,suzukiglobal.info,"['ns-cloud-c1.googledomains.com', 'ns-cloud-c2.googledomains.com', 'ns-cloud-c3.googledomains.com', 'ns-cloud-c4.googledomains.com']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+253,suzukiglobal.info,"['ns-cloud-c1.googledomains.com', 'ns-cloud-c2.googledomains.com', 'ns-cloud-c3.googledomains.com', 'ns-cloud-c4.googledomains.com']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+254,suzukilab.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,2,1.5,Safe,['Age is less than 5']
+255,suzukilab.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,2,1.5,Safe,['Age is less than 5']
+256,suzukimf.info,"['ns1027.ui-dns.biz', 'ns1077.ui-dns.org', 'ns1086.ui-dns.com', 'ns1115.ui-dns.de']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+257,suzukimf.info,"['ns1027.ui-dns.biz', 'ns1077.ui-dns.org', 'ns1086.ui-dns.com', 'ns1115.ui-dns.de']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+258,suzukiyui.info,"['ns2.star-domain.jp', 'ns1.star-domain.jp', 'ns3.star-domain.jp']",No,Irrelevant,Unavailable,Yes,3,1.5,Safe,['Age is less than 5']
+259,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+260,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+261,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+262,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+263,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+264,suzukiyui.info,"['ns2.star-domain.jp', 'ns1.star-domain.jp', 'ns3.star-domain.jp']",No,Irrelevant,Unavailable,Yes,3,1.5,Safe,['Age is less than 5']
+265,suzuki-denki.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+266,suzukiglobal.info,"['ns-cloud-c1.googledomains.com', 'ns-cloud-c2.googledomains.com', 'ns-cloud-c3.googledomains.com', 'ns-cloud-c4.googledomains.com']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+267,suzukiglobal.info,"['ns-cloud-c1.googledomains.com', 'ns-cloud-c2.googledomains.com', 'ns-cloud-c3.googledomains.com', 'ns-cloud-c4.googledomains.com']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+268,suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+269,suzukimotorcycle.info,"['ns-1050.awsdns-03.org', 'ns-436.awsdns-54.com', 'ns-811.awsdns-37.net', 'ns-1742.awsdns-25.co.uk']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+270,suzuki-denki.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+271,suzuki-denki.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+272,suzukirentacar.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+273,suzukirentacar.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+274,suzukirentacar.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+275,suzukirentacar.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+276,suzukilab.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,2,1.5,Safe,['Age is less than 5']
+277,suzukihustler.info,"['ns1068.ui-dns.de', 'ns1020.ui-dns.biz', 'ns1029.ui-dns.org', 'ns1083.ui-dns.com']",No,Irrelevant,Unavailable,Yes,0,1.5,Safe,['Age is less than 5']
+278,suzukihustler.info,"['ns1068.ui-dns.de', 'ns1020.ui-dns.biz', 'ns1029.ui-dns.org', 'ns1083.ui-dns.com']",No,Irrelevant,Unavailable,Yes,0,1.5,Safe,['Age is less than 5']
+279,suzukihustler.info,"['ns1068.ui-dns.de', 'ns1020.ui-dns.biz', 'ns1029.ui-dns.org', 'ns1083.ui-dns.com']",No,Irrelevant,Unavailable,Yes,0,1.5,Safe,['Age is less than 5']
+280,suzukihustler.info,"['ns1068.ui-dns.de', 'ns1020.ui-dns.biz', 'ns1029.ui-dns.org', 'ns1083.ui-dns.com']",No,Irrelevant,Unavailable,Yes,0,1.5,Safe,['Age is less than 5']
+281,suzukimf.info,"['ns1027.ui-dns.biz', 'ns1077.ui-dns.org', 'ns1086.ui-dns.com', 'ns1115.ui-dns.de']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+282,suzukirentacar.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,1,1.5,Safe,['Age is less than 5']
+283,suzuki-denki.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,4,1.5,Safe,['Age is less than 5']
+284,suzukigumi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+285,suzukimiki.info,"['dns02.gmoserver.jp', 'dns01.gmoserver.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+286,suzukiharuka.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,9,0.7,Safe,['Fewer than 3 hosting servers']
+287,suzukiflute.info,"['ns23.domaincontrol.com', 'ns24.domaincontrol.com']",No,Irrelevant,Unavailable,Yes,17,0.7,Safe,['Fewer than 3 hosting servers']
+288,suzukiflute.info,"['ns23.domaincontrol.com', 'ns24.domaincontrol.com']",No,Irrelevant,Unavailable,Yes,17,0.7,Safe,['Fewer than 3 hosting servers']
+289,suzukiganka.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+290,suzukialkatresz.info,"['ns1.dotroll.com', 'ns2.dotroll.com']",No,Irrelevant,Unavailable,Yes,13,0.7,Safe,['Fewer than 3 hosting servers']
+291,suzukialkatresz.info,"['ns1.dotroll.com', 'ns2.dotroll.com']",No,Irrelevant,Unavailable,Yes,13,0.7,Safe,['Fewer than 3 hosting servers']
+292,suzukiharuka.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,9,0.7,Safe,['Fewer than 3 hosting servers']
+293,suzukigumi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+294,suzuki-tokuhisa.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,7,0.7,Safe,['Fewer than 3 hosting servers']
+295,suzuki-tokuhisa.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,7,0.7,Safe,['Fewer than 3 hosting servers']
+296,suzuki-sw.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,12,0.7,Safe,['Fewer than 3 hosting servers']
+297,suzuki-sw.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,12,0.7,Safe,['Fewer than 3 hosting servers']
+298,suzuki-naika.info,"['ns1.xserver.jp', 'ns2.xserver.jp']",No,Irrelevant,Unavailable,Yes,10,0.7,Safe,['Fewer than 3 hosting servers']
+299,suzukiyoko.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,11,0.7,Safe,['Fewer than 3 hosting servers']
+300,suzukizouen.info,"['01.dnsv.jp', '02.dnsv.jp']",No,Irrelevant,Unavailable,Yes,13,0.7,Safe,['Fewer than 3 hosting servers']
+301,suzukizouen.info,"['01.dnsv.jp', '02.dnsv.jp']",No,Irrelevant,Unavailable,Yes,13,0.7,Safe,['Fewer than 3 hosting servers']
+302,masahiro-suzuki.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+303,suzukiyoko.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,11,0.7,Safe,['Fewer than 3 hosting servers']
+304,suzuki-sr.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,12,0.7,Safe,['Fewer than 3 hosting servers']
+305,suzuki-sr.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,12,0.7,Safe,['Fewer than 3 hosting servers']
+306,suzuki-piano.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+307,suzuki-naika.info,"['ns1.xserver.jp', 'ns2.xserver.jp']",No,Irrelevant,Unavailable,Yes,10,0.7,Safe,['Fewer than 3 hosting servers']
+308,suzukiganka.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+309,suzuki-piano.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+310,suzukimusicdallas.info,"['ns17.domaincontrol.com', 'ns18.domaincontrol.com']",No,Irrelevant,Unavailable,Yes,13,0.7,Safe,['Fewer than 3 hosting servers']
+311,suzuki-iin.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,15,0.7,Safe,['Fewer than 3 hosting servers']
+312,suzukilatex.info,"['dns02.gmoserver.jp', 'dns01.gmoserver.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+313,suzuki-jimny.info,"['ns5.kasserver.com', 'ns6.kasserver.com']",No,Irrelevant,Unavailable,Yes,20,0.7,Safe,['Fewer than 3 hosting servers']
+314,suzukitsmotorcycleparts.info,"['ns1.suzukitsmotorcycleparts.info', 'ns2.suzukitsmotorcycleparts.info']",No,Irrelevant,Unavailable,Yes,8,0.7,Safe,['Fewer than 3 hosting servers']
+315,suzuki-days.info,"['shades14.rzone.de', 'docks17.rzone.de']",No,Irrelevant,Unavailable,Yes,16,0.7,Safe,['Fewer than 3 hosting servers']
+316,suzuki-dc.info,"['ns2.namedserver.net', 'ns.namedserver.net']",No,Irrelevant,Unavailable,Yes,21,0.7,Safe,['Fewer than 3 hosting servers']
+317,suzuki-dc.info,"['ns2.namedserver.net', 'ns.namedserver.net']",No,Irrelevant,Unavailable,Yes,21,0.7,Safe,['Fewer than 3 hosting servers']
+318,suzuki-days.info,"['shades14.rzone.de', 'docks17.rzone.de']",No,Irrelevant,Unavailable,Yes,16,0.7,Safe,['Fewer than 3 hosting servers']
+319,suzuki-cl.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+320,suzuki-cl.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+321,suzukis.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",No,Irrelevant,Unavailable,Yes,9,0.7,Safe,['Fewer than 3 hosting servers']
+322,suzukinaika.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,16,0.7,Safe,['Fewer than 3 hosting servers']
+323,suzukinaika.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,16,0.7,Safe,['Fewer than 3 hosting servers']
+324,suzukis.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",No,Irrelevant,Unavailable,Yes,9,0.7,Safe,['Fewer than 3 hosting servers']
+325,suzukimusicdallas.info,"['ns17.domaincontrol.com', 'ns18.domaincontrol.com']",No,Irrelevant,Unavailable,Yes,13,0.7,Safe,['Fewer than 3 hosting servers']
+326,suzuki-katana.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+327,suzuki-katana.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+328,suzuki-grenoble.info,"['dns107.ovh.net', 'ns107.ovh.net']",No,Irrelevant,Unavailable,Yes,7,0.7,Safe,['Fewer than 3 hosting servers']
+329,suzuki-grenoble.info,"['dns107.ovh.net', 'ns107.ovh.net']",No,Irrelevant,Unavailable,Yes,7,0.7,Safe,['Fewer than 3 hosting servers']
+330,suzukilatex.info,"['dns02.gmoserver.jp', 'dns01.gmoserver.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+331,suzuki-iin.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,15,0.7,Safe,['Fewer than 3 hosting servers']
+332,suzuki-jimny.info,"['ns5.kasserver.com', 'ns6.kasserver.com']",No,Irrelevant,Unavailable,Yes,20,0.7,Safe,['Fewer than 3 hosting servers']
+333,suzuki-dental.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,18,0.7,Safe,['Fewer than 3 hosting servers']
+334,suzuki-dent.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,17,0.7,Safe,['Fewer than 3 hosting servers']
+335,suzukisetsubi.info,"['ns03.domainserver.ne.jp', 'ns04.domainserver.ne.jp']",No,Irrelevant,Unavailable,Yes,7,0.7,Safe,['Fewer than 3 hosting servers']
+336,suzukishuichi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+337,suzukishuichi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+338,suzukisetsubi.info,"['ns03.domainserver.ne.jp', 'ns04.domainserver.ne.jp']",No,Irrelevant,Unavailable,Yes,7,0.7,Safe,['Fewer than 3 hosting servers']
+339,suzukishika.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,19,0.7,Safe,['Fewer than 3 hosting servers']
+340,suzuki-dent.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,17,0.7,Safe,['Fewer than 3 hosting servers']
+341,suzuki-dental.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,18,0.7,Safe,['Fewer than 3 hosting servers']
+342,suzukishika.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",No,Irrelevant,Unavailable,Yes,19,0.7,Safe,['Fewer than 3 hosting servers']
+343,suzuki-sekkotsuin.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",No,Irrelevant,Unavailable,Yes,6,0.7,Safe,['Fewer than 3 hosting servers']
+344,suzuki-shika.info,"['dns0.heteml.jp', 'dns1.heteml.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+345,suzuki-shika.info,"['dns0.heteml.jp', 'dns1.heteml.jp']",No,Irrelevant,Unavailable,Yes,14,0.7,Safe,['Fewer than 3 hosting servers']
+346,suzuki.zone,[],-,Domain Available,Unavailable,No,0,0.0,Unknown,['[WinError 10054] An existing connection was forcibly closed by the remote host']
+347,suzuki-ballet.info,"['ns3.value-domain.com', 'ns1.value-domain.com', 'ns2.value-domain.com', 'ns4.value-domain.com', 'ns5.value-domain.com']",No,Irrelevant,Unavailable,Yes,15,0.0,Safe,[]
+348,suzuki-ballet.info,"['ns3.value-domain.com', 'ns1.value-domain.com', 'ns2.value-domain.com', 'ns4.value-domain.com', 'ns5.value-domain.com']",No,Irrelevant,Unavailable,Yes,15,0.0,Safe,[]
+349,auto-suzuki.info,"['ns1048.ui-dns.de', 'ns1048.ui-dns.com', 'ns1048.ui-dns.biz', 'ns1048.ui-dns.org']",No,Irrelevant,Unavailable,Yes,11,0.0,Safe,[]
+350,auto-suzuki.info,"['ns1048.ui-dns.de', 'ns1048.ui-dns.com', 'ns1048.ui-dns.biz', 'ns1048.ui-dns.org']",No,Irrelevant,Unavailable,Yes,11,0.0,Safe,[]
+351,suzukisika.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+352,suzukisika.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+353,suzukisika.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+354,suzukisika.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+355,suzukisika.info,"['ns1.xserver.jp', 'ns4.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp', 'ns5.xserver.jp']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+356,suzukitsmotorcycleparts.info,[],-,Domain Available,Unavailable,No,0,0.0,Unknown,['[WinError 10054] An existing connection was forcibly closed by the remote host']
+357,suzuki-family.info,"['ns2.star-domain.jp', 'ns1.star-domain.jp', 'ns3.star-domain.jp']",No,Irrelevant,Unavailable,Yes,19,0.0,Safe,[]
+358,suzuki-family.info,"['ns2.star-domain.jp', 'ns1.star-domain.jp', 'ns3.star-domain.jp']",No,Irrelevant,Unavailable,Yes,19,0.0,Safe,[]
+359,suzuki-ballet.info,"['ns3.value-domain.com', 'ns1.value-domain.com', 'ns2.value-domain.com', 'ns4.value-domain.com', 'ns5.value-domain.com']",No,Irrelevant,Unavailable,Yes,15,0.0,Safe,[]
+360,suzuki-ballet.info,"['ns3.value-domain.com', 'ns1.value-domain.com', 'ns2.value-domain.com', 'ns4.value-domain.com', 'ns5.value-domain.com']",No,Irrelevant,Unavailable,Yes,15,0.0,Safe,[]
+361,suzuki-ballet.info,"['ns3.value-domain.com', 'ns1.value-domain.com', 'ns2.value-domain.com', 'ns4.value-domain.com', 'ns5.value-domain.com']",No,Irrelevant,Unavailable,Yes,15,0.0,Safe,[]
+362,suzukisangyou215.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,7,0.0,Safe,[]
+363,suzukisangyou215.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,7,0.0,Safe,[]
+364,suzukisangyou215.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,7,0.0,Safe,[]
+365,suzukisangyou215.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",No,Irrelevant,Unavailable,Yes,7,0.0,Safe,[]
+366,suzuki-kensetsu.info,prvh1064.presinet.ne.jp,No,Irrelevant,Unavailable,Yes,8,0.0,Safe,[]
+367,suzukimiyako.info,"['ns1.minibird.jp', 'ns2.minibird.jp', 'ns3.minibird.jp']",No,Irrelevant,Unavailable,Yes,12,0.0,Safe,[]
+368,suzukimiyako.info,"['ns1.minibird.jp', 'ns2.minibird.jp', 'ns3.minibird.jp']",No,Irrelevant,Unavailable,Yes,12,0.0,Safe,[]
+369,suzukimiyako.info,"['ns1.minibird.jp', 'ns2.minibird.jp', 'ns3.minibird.jp']",No,Irrelevant,Unavailable,Yes,12,0.0,Safe,[]
+370,suzuki-family.info,"['ns2.star-domain.jp', 'ns1.star-domain.jp', 'ns3.star-domain.jp']",No,Irrelevant,Unavailable,Yes,19,0.0,Safe,[]
+371,suzukidc.info,"['ns1.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp']",No,Irrelevant,Unavailable,Yes,19,0.0,Safe,[]
+372,suzukidc.info,"['ns1.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp']",No,Irrelevant,Unavailable,Yes,19,0.0,Safe,[]
+373,suzukidc.info,"['ns1.xserver.jp', 'ns3.xserver.jp', 'ns2.xserver.jp']",No,Irrelevant,Unavailable,Yes,19,0.0,Safe,[]
+374,suzukiclinic.info,"['ns-1718.awsdns-22.co.uk', 'ns-997.awsdns-60.net', 'ns-497.awsdns-62.com', 'ns-1287.awsdns-32.org']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+375,suzukiclinic.info,"['ns-1718.awsdns-22.co.uk', 'ns-997.awsdns-60.net', 'ns-497.awsdns-62.com', 'ns-1287.awsdns-32.org']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+376,suzukiclinic.info,"['ns-1718.awsdns-22.co.uk', 'ns-997.awsdns-60.net', 'ns-497.awsdns-62.com', 'ns-1287.awsdns-32.org']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+377,suzukiclinic.info,"['ns-1718.awsdns-22.co.uk', 'ns-997.awsdns-60.net', 'ns-497.awsdns-62.com', 'ns-1287.awsdns-32.org']",No,Irrelevant,Unavailable,Yes,17,0.0,Safe,[]
+378,auto-suzuki.info,"['ns1048.ui-dns.de', 'ns1048.ui-dns.com', 'ns1048.ui-dns.biz', 'ns1048.ui-dns.org']",No,Irrelevant,Unavailable,Yes,11,0.0,Safe,[]
+379,auto-suzuki.info,"['ns1048.ui-dns.de', 'ns1048.ui-dns.com', 'ns1048.ui-dns.biz', 'ns1048.ui-dns.org']",No,Irrelevant,Unavailable,Yes,11,0.0,Safe,[]
+380,ns1.suzuki-ballet.info,"['ns3.value-domain.com', 'ns1.value-domain.com', 'ns2.value-domain.com', 'ns4.value-domain.com', 'ns5.value-domain.com']",No,Irrelevant,Unavailable,Yes,15,0.0,Safe,[]
+381,maruti-suzuki.biz,[],-,Domain Available,Unavailable,No,0,0.0,Unknown,"[""No Data Found\r\nURL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/\r\n>>> Last update of WHOIS database: 2025-06-05T08:30:17Z <<<\r\n\r\nFor more information on Whois status codes, please visit https://icann.org/epp\r\n\r\nThe Service is provided so that you may look up certain information in relation to domain names that we store in our database.\r\n\r\nUse of the Service is subject to our policies, in particular you should familiarise yourself with our Acceptable Use Policy and our Privacy Policy.\r\n\r\nThe information provided by this Service is 'as is' and we make no guarantee of it its accuracy.\r\n\r\nYou agree that by your use of the Service you will not use the information provided by us in a way which is:\r\n* inconsistent with any applicable laws,\r\n* inconsistent with any policy issued by us,\r\n* to generate, distribute, or facilitate unsolicited mass email, promotions, advertisings or other solicitations, or\r\n* to enable high volume, automated, electronic processes that apply to the Service.\r\n\r\nYou acknowledge that:\r\n* a response from the Service that a domain name is 'available', does not guarantee that is able to be registered,\r\n* we may restrict, suspend or terminate your access to the Service at any time, and\r\n* the copying, compilation, repackaging, dissemination or other use of the information provided by the Service is not permitted, without our express written consent.\r\n\r\nThis information has been prepared and published in order to represent administrative and technical management of the TLD.\r\n\r\nWe may discontinue or amend any part or the whole of these Terms of Service from time to time at our absolute discretion.\r\n""]"
+382,maruti-suzuki.biz,[],-,Domain Available,Unavailable,No,0,0.0,Unknown,"[""No Data Found\r\nURL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/\r\n>>> Last update of WHOIS database: 2025-06-05T07:24:18Z <<<\r\n\r\nFor more information on Whois status codes, please visit https://icann.org/epp\r\n\r\nThe Service is provided so that you may look up certain information in relation to domain names that we store in our database.\r\n\r\nUse of the Service is subject to our policies, in particular you should familiarise yourself with our Acceptable Use Policy and our Privacy Policy.\r\n\r\nThe information provided by this Service is 'as is' and we make no guarantee of it its accuracy.\r\n\r\nYou agree that by your use of the Service you will not use the information provided by us in a way which is:\r\n* inconsistent with any applicable laws,\r\n* inconsistent with any policy issued by us,\r\n* to generate, distribute, or facilitate unsolicited mass email, promotions, advertisings or other solicitations, or\r\n* to enable high volume, automated, electronic processes that apply to the Service.\r\n\r\nYou acknowledge that:\r\n* a response from the Service that a domain name is 'available', does not guarantee that is able to be registered,\r\n* we may restrict, suspend or terminate your access to the Service at any time, and\r\n* the copying, compilation, repackaging, dissemination or other use of the information provided by the Service is not permitted, without our express written consent.\r\n\r\nThis information has been prepared and published in order to represent administrative and technical management of the TLD.\r\n\r\nWe may discontinue or amend any part or the whole of these Terms of Service from time to time at our absolute discretion.\r\n""]"

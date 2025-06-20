@@ -1,0 +1,12 @@
+suzuki.zone.	3600	in	ds	61525 8 2 F61BF5C133B05D9EB9AC5FA14DDCBE0AB69869472B4CB3A55C0A0AEA8CE8D98A
+suzuki.zone.	3600	in	ns	ns.amessage.de.
+suzuki.zone.	3600	in	ns	ns.amessage.eu.
+suzuki.zone.	3600	in	ns	ns.p7m.eu.
+suzuki.zone.	3600	in	rrsig	DS 8 2 3600 20250622161305 20250601151305 35553 zone. B4xTdNBI03ABpSf09EkY/jUcy2jSC6M2EuYSD3m8l6rtPOskNjWTsn6Z75PHFON0HZ1Jq/AHHy+0Ua++oi2EGdlTgCRSgytdEukHUM3tZAq6Lm2QpaD+Ep4VzfcA5jXVthRl0085sSdDU3xW5WuB1Y+6EUo9H+Q+TgbonO31pXk=
+delhi-maruti-643568360.click.	900	in	ns	ns15.abovedomains.com.
+delhi-maruti-643568360.click.	900	in	ns	ns16.abovedomains.com.
+maruti-suzuki.in.
+maruti.in.
+maruti-suzuki.com.
+maruti-suzuki.biz.
+marutisuzuki.xyz.

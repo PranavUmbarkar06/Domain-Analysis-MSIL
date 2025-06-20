@@ -1,0 +1,4439 @@
+Suspicious Domains Found:
+car-suzuki.in
+officialsuzuki.in
+deals-suzuki.in
+maruti-car.co.in
+marutisuzuki.in
+suzukideals.com
+suzuki-official.co.in
+officialmaruti.co.in
+suzuki-deals.co.in
+suzuki-offers.in
+offers-suzuki.in
+suzukideals.co.in
+suzuki-car.co.in
+officialmaruti.in
+maruti-suzuki.com
+suzukioffers.in
+dealssuzuki.in
+maruti-offers.co.in
+deals-maruti.co.in
+suzukiofficial.co.in
+suzuki-offers.co.in
+suzukiofficial.in
+official-maruti.in
+maruti-offers.in
+offers-suzuki.co.in
+car-suzuki.com
+marutiofficial.co.in
+suzukiofficial.com
+offers-maruti.in
+offersmaruti.co.in
+suzukimaruti.co.in
+maruticar.co.in
+maruti-deals.in
+maruti-official.in
+maruti-suzuki.in
+dealsmaruti.in
+deals-maruti.in
+dealsmaruti.co.in
+offersmaruti.in
+maruti-suzuki.co.in
+suzuki-deals.in
+suzuki-official.in
+dealssuzuki.co.in
+suzukioffers.com
+carmaruti.in
+car-maruti.in
+suzuki-maruti.co.in
+marutideals.in
+official-maruti.co.in
+suzukicar.com
+offers-maruti.co.in
+car-suzuki.co.in
+officialsuzuki.co.in
+suzukicar.co.in
+suzukideals.in
+maruticar.com
+suzukimaruti.in
+suzukioffers.co.in
+carmaruti.co.in
+deals-suzuki.co.in
+marutisuzuki.co.in
+carsuzuki.in
+official-suzuki.in
+marutioffers.in
+marutiofficial.in
+marutideals.co.in
+maruticar.in
+official-suzuki.co.in
+maruti-official.co.in
+suzuki-maruti.in
+car-maruti.co.in
+marutioffers.co.in
+suzukicar.in
+maruti-car.in
+carsuzuki.co.in
+offerssuzuki.co.in
+maruti-deals.co.in
+offerssuzuki.in
+suzuki-car.in
+
+
+
+Checking: offers-car.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: carmaruti.net
+None
+Checking: official-car.org
+None
+Checking: carofficial.biz
+None
+Checking: dealscar.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-official.biz
+None
+Checking: caroffers.in
+{
+  "domain_name": "caroffers.in",
+  "registrar": "DYNADOT LLC",
+  "registrar_url": [
+    "www.dynadot.com",
+    "http://www.dynadot.com"
+  ],
+  "registrar_iana": "472",
+  "updated_date": [
+    "2025-03-26 00:16:59.084000",
+    "2025-03-21 00:17:00"
+  ],
+  "creation_date": [
+    "2017-02-09 20:00:38.041000",
+    "2017-02-09 20:00:38"
+  ],
+  "expiration_date": [
+    "2026-02-09 20:00:38.041000",
+    "2026-02-09 20:00:38"
+  ],
+  "name_servers": [
+    "ns1.parkingcrew.net",
+    "verification-gtqfjejeoke9r3uonbsh8e.ns101.verify.hn",
+    "ns2.parkingcrew.net"
+  ],
+  "organization": "Treadall Inc.",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "ON"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "info@dynadot.com",
+    "abuse@dynadot.com",
+    "deanc@treadall.com",
+    "deanc@ascenddomains.com"
+  ],
+  "country": "CA",
+  "dnssec": "unsigned"
+}
+Checking: carsuzuki.biz
+None
+Checking: offersmaruti.org
+None
+Checking: offers-suzuki.net
+None
+Checking: car-offers.biz
+None
+Checking: official-maruti.org
+None
+Checking: dealsofficial.com
+{
+  "domain_name": "DEALSOFFICIAL.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-03-12 22:02:42",
+    "2025-03-12 11:00:22"
+  ],
+  "creation_date": [
+    "2024-01-29 15:31:53",
+    "2024-01-29 10:31:53"
+  ],
+  "expiration_date": [
+    "2026-01-29 15:31:53",
+    "2026-01-29 10:31:53"
+  ],
+  "name_servers": [
+    "NS1.AFTERNIC.COM",
+    "NS2.AFTERNIC.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": [
+    "abuse@godaddy.com",
+    "domains@pumpmedia.com",
+    "contact@pumpmedia.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Domain Admin - This Domain is For Sale",
+  "org": "PumpMedia.com",
+  "address": [
+    "9301 tampa ave",
+    "#101"
+  ],
+  "city": "Northridge",
+  "state": "California",
+  "registrant_postal_code": "91324",
+  "country": "US"
+}
+Checking: suzuki-car.net
+None
+Checking: suzukimaruti.biz
+None
+Checking: official-car.net
+None
+Checking: caroffers.net
+{
+  "domain_name": "CAROFFERS.NET",
+  "registrar": "NAMECHEAP INC",
+  "registrar_url": "http://www.namecheap.com",
+  "reseller": "NAMECHEAP INC",
+  "whois_server": "whois.namecheap.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-10-15 10:09:50",
+    "2024-10-15 10:09:50.500000"
+  ],
+  "creation_date": "2023-10-12 21:47:00",
+  "expiration_date": "2025-10-12 21:47:00",
+  "name_servers": [
+    "DNS1.REGISTRAR-SERVERS.COM",
+    "DNS2.REGISTRAR-SERVERS.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "abuse@namecheap.com",
+    "909e75a1ca544709b39eccee6ba575c5.protect@withheldforprivacy.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Redacted for Privacy",
+  "org": "Privacy service provided by Withheld for Privacy ehf",
+  "address": "Kalkofnsvegur 2",
+  "city": "Reykjavik",
+  "state": "Capital Region",
+  "registrant_postal_code": "101",
+  "country": "IS"
+}
+Checking: car-suzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offersdeals.net
+None
+Checking: maruti-deals.org
+None
+Checking: offerscar.net
+None
+Checking: marutideals.net
+None
+Checking: officialsuzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-suzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-deals.com
+{
+  "domain_name": "OFFICIAL-DEALS.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-12-03 14:17:07",
+    "2024-12-02 15:04:35"
+  ],
+  "creation_date": [
+    "2024-12-02 20:04:35",
+    "2024-12-02 15:04:35"
+  ],
+  "expiration_date": [
+    "2025-12-02 20:04:35",
+    "2025-12-02 15:04:35"
+  ],
+  "name_servers": [
+    "NS1.AFTERNIC.COM",
+    "NS2.AFTERNIC.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: car-deals.com
+{
+  "domain_name": "CAR-DEALS.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-04-30 16:55:19",
+    "2025-04-30 11:55:17"
+  ],
+  "creation_date": [
+    "2015-04-29 18:50:54",
+    "2015-04-29 13:50:54"
+  ],
+  "expiration_date": [
+    "2026-04-29 18:50:54",
+    "2026-04-29 13:50:54"
+  ],
+  "name_servers": [
+    "PDNS11.DOMAINCONTROL.COM",
+    "PDNS12.DOMAINCONTROL.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: official-deals.org
+None
+Checking: deals-offers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-maruti.com
+None
+Checking: suzuki-car.com
+None
+Checking: offers-maruti.biz
+None
+Checking: dealsofficial.org
+None
+Checking: deals-official.net
+None
+Checking: maruti-car.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: dealsmaruti.net
+None
+Checking: officialoffers.net
+{
+  "domain_name": "OFFICIALOFFERS.NET",
+  "registrar": "HOSTINGER operations, UAB",
+  "registrar_url": "http://www.hostinger.com",
+  "reseller": null,
+  "whois_server": "whois.hostinger.com",
+  "referral_url": null,
+  "updated_date": "2024-11-25 00:51:55",
+  "creation_date": "2023-12-22 00:49:28",
+  "expiration_date": "2025-12-22 00:49:28",
+  "name_servers": [
+    "NS1.DNS-PARKING.COM",
+    "NS2.DNS-PARKING.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "abuse-tracker@hostinger.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: marutisuzuki.com
+{
+  "domain_name": "MARUTISUZUKI.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-04-11 07:12:05",
+    "2025-04-11 02:12:04"
+  ],
+  "creation_date": [
+    "1999-02-24 05:00:00",
+    "1999-02-24 00:00:00"
+  ],
+  "expiration_date": [
+    "2027-02-24 05:00:00",
+    "2027-02-24 00:00:00"
+  ],
+  "name_servers": [
+    "NS1-36.AZURE-DNS.COM",
+    "NS2-36.AZURE-DNS.NET",
+    "NS3-36.AZURE-DNS.ORG",
+    "NS4-36.AZURE-DNS.INFO"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "signedDelegation",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+marutisuzuki.com
+Checking: cardeals.biz
+{
+  "domain_name": "cardeals.biz",
+  "domain__id": "REDACTED FOR PRIVACY",
+  "registrar": "CSC Corporate Domains, Inc.",
+  "registrar_url": "whois.corporatedomains.com",
+  "registrar_id": "299",
+  "registrar_email": "domainabuse@cscglobal.com",
+  "registrar_phone": "+1.8887802723",
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "registrant_id": "REDACTED FOR PRIVACY",
+  "registrant_name": "REDACTED FOR PRIVACY",
+  "registrant_address": "REDACTED FOR PRIVACY",
+  "registrant_city": "REDACTED FOR PRIVACY",
+  "registrant_state_province": "GA",
+  "registrant_postal_code": "REDACTED FOR PRIVACY",
+  "registrant_country": "US",
+  "registrant_country_code": null,
+  "registrant_phone_number": "REDACTED FOR PRIVACY",
+  "registrant_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+  "admin_id": "REDACTED FOR PRIVACY",
+  "admin_name": "REDACTED FOR PRIVACY",
+  "admin_organization": "REDACTED FOR PRIVACY",
+  "admin_address": "REDACTED FOR PRIVACY",
+  "admin_city": "REDACTED FOR PRIVACY",
+  "admin_state_province": "REDACTED FOR PRIVACY",
+  "admin_postal_code": "REDACTED FOR PRIVACY",
+  "admin_country": "REDACTED FOR PRIVACY",
+  "admin_phone_number": "REDACTED FOR PRIVACY",
+  "admin_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+  "tech_id": "REDACTED FOR PRIVACY",
+  "tech_name": "REDACTED FOR PRIVACY",
+  "tech_organization": "REDACTED FOR PRIVACY",
+  "tech_address": "REDACTED FOR PRIVACY",
+  "tech_city": "REDACTED FOR PRIVACY",
+  "tech_state_province": "REDACTED FOR PRIVACY",
+  "tech_postal_code": "REDACTED FOR PRIVACY",
+  "tech_country": "REDACTED FOR PRIVACY",
+  "tech_phone_number": "REDACTED FOR PRIVACY",
+  "tech_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+  "name_servers": [
+    "ns6.worldnic.com",
+    "ns5.worldnic.com"
+  ],
+  "creation_date": "2001-11-15 08:38:20",
+  "expiration_date": null,
+  "updated_date": "2024-11-19 06:21:47"
+}
+Checking: marutisuzuki.in
+{
+  "domain_name": "marutisuzuki.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-06-02 06:32:31.699000",
+    "2025-02-13 13:53:19"
+  ],
+  "creation_date": [
+    "2005-02-16 06:31:19.837000",
+    "2005-02-16 06:31:19"
+  ],
+  "expiration_date": [
+    "2026-02-16 06:31:19.837000",
+    "2026-02-16 06:31:19"
+  ],
+  "name_servers": [
+    "ns46.domaincontrol.com",
+    "ns45.domaincontrol.com"
+  ],
+  "organization": "Maruti Suzuki India Limited",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Haryana"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: deals-car.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukideals.com
+{
+  "domain_name": "SUZUKIDEALS.COM",
+  "registrar": "Porkbun LLC",
+  "registrar_url": "http://porkbun.com",
+  "reseller": null,
+  "whois_server": "whois.porkbun.com",
+  "referral_url": null,
+  "updated_date": "2025-01-24 03:45:05",
+  "creation_date": "1999-01-31 05:00:00",
+  "expiration_date": "2026-01-31 05:00:00",
+  "name_servers": [
+    "PDNS09.DOMAINCONTROL.COM",
+    "PDNS10.DOMAINCONTROL.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited"
+  ],
+  "emails": "abuse@porkbun.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: suzuki-official.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialmaruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offersofficial.net
+None
+Checking: official-car.com
+None
+Checking: suzukideals.biz
+None
+Checking: offerscar.biz
+None
+Checking: deals-suzuki.biz
+None
+Checking: dealssuzuki.net
+None
+Checking: suzuki-deals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-deals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzuki-offers.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-car.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialmaruti.biz
+None
+Checking: offers-suzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukideals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialdeals.biz
+None
+Checking: suzuki-car.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzuki-car.biz
+None
+Checking: officialmaruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-official.net
+None
+Checking: officialdeals.co.in
+{
+  "domain_name": "officialdeals.co.in",
+  "registrar": "Porkbun LLC",
+  "registrar_url": "porkbun.com",
+  "registrar_iana": "1861",
+  "updated_date": "2024-12-03 07:38:34.937000",
+  "creation_date": "2014-11-28 19:35:21.602000",
+  "expiration_date": "2025-11-28 19:35:21.602000",
+  "name_servers": [
+    "ns05.domaincontrol.com",
+    "ns06.domaincontrol.com"
+  ],
+  "organization": "Privacy service provided by Withheld for Privacy ehf",
+  "state": "REDACTED FOR PRIVACY",
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited"
+  ],
+  "emails": "tech@porkbun.com",
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: maruti-suzuki.com
+{
+  "domain_name": "MARUTI-SUZUKI.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-03-10 07:18:47",
+    "2025-03-10 02:18:46"
+  ],
+  "creation_date": [
+    "2000-03-23 02:01:48",
+    "2000-03-22 21:01:48"
+  ],
+  "expiration_date": [
+    "2026-03-23 01:01:48",
+    "2026-03-22 20:01:48"
+  ],
+  "name_servers": [
+    "NS71.DOMAINCONTROL.COM",
+    "NS72.DOMAINCONTROL.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: offers-maruti.org
+None
+Checking: suzuki-car.org
+None
+Checking: suzuki-offers.net
+None
+Checking: suzukioffers.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-suzuki.biz
+None
+Checking: deals-official.biz
+None
+Checking: car-deals.net
+{
+  "domain_name": "CAR-DEALS.NET",
+  "registrar": "Cloudflare, Inc.",
+  "registrar_url": [
+    "http://www.cloudflare.com",
+    "https://www.cloudflare.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.cloudflare.com",
+  "referral_url": null,
+  "updated_date": "2025-05-01 15:05:30",
+  "creation_date": "2025-05-01 15:05:25",
+  "expiration_date": "2026-05-01 15:05:25",
+  "name_servers": [
+    "SONNY.NS.CLOUDFLARE.COM",
+    "WALK.NS.CLOUDFLARE.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "registrar-abuse@cloudflare.com",
+  "dnssec": "unsigned",
+  "name": "DATA REDACTED",
+  "org": "DATA REDACTED",
+  "address": "DATA REDACTED",
+  "city": "DATA REDACTED",
+  "state": "WY",
+  "registrant_postal_code": "DATA REDACTED",
+  "country": "US"
+}
+Checking: deals-official.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-maruti.net
+None
+Checking: suzuki-official.biz
+None
+Checking: marutioffers.org
+None
+Checking: dealsoffers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: cardeals.org
+{
+  "domain_name": "cardeals.org",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": "http://www.whois.godaddy.com",
+  "reseller": null,
+  "whois_server": "http://whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": "2024-10-17 04:00:40",
+  "creation_date": "1998-09-03 04:00:00",
+  "expiration_date": "2025-09-02 04:00:00",
+  "name_servers": [
+    "ns21.domaincontrol.com",
+    "ns22.domaincontrol.com"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "REDACTED",
+  "org": "Domains By Proxy, LLC",
+  "address": "REDACTED",
+  "city": "REDACTED",
+  "state": "Arizona",
+  "registrant_postal_code": "REDACTED",
+  "country": "US"
+}
+Checking: deals-offers.net
+None
+Checking: deals-offers.biz
+None
+Checking: dealssuzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-suzuki.com
+None
+Checking: maruti-offers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-car.com
+None
+Checking: deals-suzuki.com
+None
+Checking: offers-car.biz
+None
+Checking: suzukioffers.biz
+None
+Checking: car-maruti.net
+None
+Checking: carmaruti.org
+None
+Checking: offersmaruti.net
+None
+Checking: deals-maruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: dealsofficial.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-official.com
+None
+Checking: dealsoffers.in
+{
+  "domain_name": "dealsoffers.in",
+  "registrar": "HOSTINGER operations, UAB",
+  "registrar_url": "http://www.hostinger.com",
+  "registrar_iana": "1636",
+  "updated_date": "2025-05-29 20:49:28.647000",
+  "creation_date": "2024-04-04 09:30:30.651000",
+  "expiration_date": "2026-04-04 09:30:30.651000",
+  "name_servers": [
+    "ns1.dns-parking.com",
+    "ns2.dns-parking.com"
+  ],
+  "organization": null,
+  "state": "REDACTED FOR PRIVACY",
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "domains@hostinger.com",
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: suzuki-offers.org
+None
+Checking: suzukiofficial.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialdeals.com
+{
+  "domain_name": "OFFICIALDEALS.COM",
+  "registrar": "Alpine Domains Inc.",
+  "registrar_url": "http://www.alpinedomains.com",
+  "reseller": null,
+  "whois_server": "whois.alpinedomains.com",
+  "referral_url": null,
+  "updated_date": "2024-08-22 09:05:11",
+  "creation_date": "2008-01-12 11:05:49",
+  "expiration_date": "2027-01-12 11:05:49",
+  "name_servers": [
+    "NS1.POWER-DNS.COM",
+    "NS2.POWER-DNS.COM",
+    "NS3.POWER-DNS.COM"
+  ],
+  "status": "ok https://icann.org/epp#ok",
+  "emails": "domainadmin@alpinedomains.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: suzukicar.biz
+None
+Checking: car-deals.biz
+{
+  "domain_name": "car-deals.biz",
+  "domain__id": "REDACTED FOR PRIVACY",
+  "registrar": "CSC Corporate Domains, Inc.",
+  "registrar_url": "whois.corporatedomains.com",
+  "registrar_id": "299",
+  "registrar_email": "domainabuse@cscglobal.com",
+  "registrar_phone": "+1.8887802723",
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "registrant_id": "REDACTED FOR PRIVACY",
+  "registrant_name": "REDACTED FOR PRIVACY",
+  "registrant_address": "REDACTED FOR PRIVACY",
+  "registrant_city": "REDACTED FOR PRIVACY",
+  "registrant_state_province": "GA",
+  "registrant_postal_code": "REDACTED FOR PRIVACY",
+  "registrant_country": "US",
+  "registrant_country_code": null,
+  "registrant_phone_number": "REDACTED FOR PRIVACY",
+  "registrant_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+  "admin_id": "REDACTED FOR PRIVACY",
+  "admin_name": "REDACTED FOR PRIVACY",
+  "admin_organization": "REDACTED FOR PRIVACY",
+  "admin_address": "REDACTED FOR PRIVACY",
+  "admin_city": "REDACTED FOR PRIVACY",
+  "admin_state_province": "REDACTED FOR PRIVACY",
+  "admin_postal_code": "REDACTED FOR PRIVACY",
+  "admin_country": "REDACTED FOR PRIVACY",
+  "admin_phone_number": "REDACTED FOR PRIVACY",
+  "admin_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+  "tech_id": "REDACTED FOR PRIVACY",
+  "tech_name": "REDACTED FOR PRIVACY",
+  "tech_organization": "REDACTED FOR PRIVACY",
+  "tech_address": "REDACTED FOR PRIVACY",
+  "tech_city": "REDACTED FOR PRIVACY",
+  "tech_state_province": "REDACTED FOR PRIVACY",
+  "tech_postal_code": "REDACTED FOR PRIVACY",
+  "tech_country": "REDACTED FOR PRIVACY",
+  "tech_phone_number": "REDACTED FOR PRIVACY",
+  "tech_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+  "name_servers": [
+    "ns57.worldnic.com",
+    "ns58.worldnic.com"
+  ],
+  "creation_date": "2001-11-07 09:52:59",
+  "expiration_date": null,
+  "updated_date": "2024-11-07 05:19:42"
+}
+Checking: maruti-car.com
+None
+Checking: maruti-offers.net
+None
+Checking: dealsoffers.com
+{
+  "domain_name": "DEALSOFFERS.COM",
+  "registrar": "GoDaddy Online Services Cayman Islands Ltd.",
+  "registrar_url": [
+    "http://www.uniregistry.com",
+    "http://uniregistry.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.uniregistrar.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-05-14 16:00:05",
+    "2024-08-21 09:29:33"
+  ],
+  "creation_date": [
+    "2005-12-01 00:53:04",
+    "2005-11-30 19:53:04"
+  ],
+  "expiration_date": [
+    "2025-12-01 00:53:04",
+    "2025-11-30 19:53:04"
+  ],
+  "name_servers": [
+    "DAMAO.NS.GIANTPANDA.COM",
+    "YANGGUANG.NS.GIANTPANDA.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@uniregistry.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: carsuzuki.com
+None
+Checking: dealsmaruti.com
+None
+Checking: deals-maruti.org
+None
+Checking: marutiofficial.org
+None
+Checking: suzuki-official.net
+None
+Checking: maruti-car.org
+None
+Checking: officialmaruti.org
+None
+Checking: marutiofficial.com
+None
+Checking: official-car.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzuki-maruti.net
+None
+Checking: deals-maruti.biz
+None
+Checking: dealscar.net
+None
+Checking: suzukideals.org
+None
+Checking: official-offers.net
+{
+  "domain_name": "OFFICIAL-OFFERS.NET",
+  "registrar": "HOSTINGER operations, UAB",
+  "registrar_url": "http://www.hostinger.com",
+  "reseller": null,
+  "whois_server": "whois.hostinger.com",
+  "referral_url": null,
+  "updated_date": "2024-08-21 22:18:57",
+  "creation_date": "2024-08-21 22:18:55",
+  "expiration_date": "2025-08-21 22:18:55",
+  "name_servers": [
+    "NS1.DNS-PARKING.COM",
+    "NS2.DNS-PARKING.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "abuse-tracker@hostinger.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: suzuki-deals.org
+None
+Checking: suzuki-offers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukiofficial.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzuki-offers.com
+None
+Checking: offers-official.biz
+None
+Checking: car-official.org
+None
+Checking: maruti-car.net
+None
+Checking: officialmaruti.com
+None
+Checking: suzuki-deals.biz
+None
+Checking: official-maruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-suzuki.org
+None
+Checking: dealsofficial.net
+None
+Checking: maruti-offers.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-car.org
+None
+Checking: offers-suzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutioffers.net
+None
+Checking: carsuzuki.net
+None
+Checking: car-suzuki.com
+{
+  "domain_name": "CAR-SUZUKI.COM",
+  "registrar": "Netowl, Inc.",
+  "registrar_url": "http://www.netowl.jp",
+  "reseller": null,
+  "whois_server": "whois.star-domain.jp",
+  "referral_url": null,
+  "updated_date": "2024-12-19 21:05:34",
+  "creation_date": "2015-02-02 08:45:27",
+  "expiration_date": "2026-02-02 08:45:27",
+  "name_servers": [
+    "NS1.XSERVER.JP",
+    "NS2.XSERVER.JP",
+    "NS3.XSERVER.JP",
+    "NS4.XSERVER.JP",
+    "NS5.XSERVER.JP"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "registrar-abuse@netowl.jp",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: official-offers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-offers.org
+None
+Checking: marutiofficial.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukiofficial.com
+{
+  "domain_name": "SUZUKIOFFICIAL.COM",
+  "registrar": "CV. Jogjacamp",
+  "registrar_url": [
+    "http://www.idwebhost.com",
+    "http://resellercamp.com/"
+  ],
+  "reseller": null,
+  "whois_server": "whois.resellercamp.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-03-06 17:31:44",
+    "2025-03-06 17:26:34"
+  ],
+  "creation_date": "2025-03-05 09:50:57",
+  "expiration_date": "2026-03-05 09:50:57",
+  "name_servers": [
+    "NS1.RUMAHWEB.COM",
+    "NS2.RUMAHWEB.COM",
+    "NS3.RUMAHWEB.NET",
+    "NS4.RUMAHWEB.NET"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientTransferProhibited (http://icann.org/epp#clientTransferProhibited)"
+  ],
+  "emails": [
+    "abuse@resellercamp.com",
+    "noreply@domaindataguard.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Domain Data Guard",
+  "org": "Domain Data Guard",
+  "address": "PO Box 404 Yogyakarta",
+  "city": "Yogyakarta",
+  "state": "Yogyakarta",
+  "registrant_postal_code": "55000",
+  "country": "ID"
+}
+Checking: cardeals.co.in
+{
+  "domain_name": "cardeals.co.in",
+  "registrar": "Spaceship, Inc.",
+  "registrar_url": [
+    "https://www.spaceship.com/",
+    "https://www.spaceship.com"
+  ],
+  "registrar_iana": "3862",
+  "updated_date": [
+    "2025-03-16 05:22:19.004000",
+    "2024-04-27 11:26:04"
+  ],
+  "creation_date": [
+    "2017-03-27 20:06:52.873000",
+    "2017-03-27 20:06:52"
+  ],
+  "expiration_date": [
+    "2026-03-27 20:06:52.873000",
+    "2026-03-27 20:06:52"
+  ],
+  "name_servers": [
+    "ns2.daaz.org",
+    "ns1.daaz.org"
+  ],
+  "organization": "Esmart Vehicles Pvt Ltd",
+  "state": "REDACTED FOR PRIVACY",
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "registry@spaceship.com",
+    "abuse@spaceship.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: caroffers.biz
+None
+Checking: car-deals.org
+{
+  "domain_name": "car-deals.org",
+  "registrar": "Cloudflare, Inc.",
+  "registrar_url": "http://www.cloudflare.com",
+  "reseller": null,
+  "whois_server": "http://whois.cloudflare.com",
+  "referral_url": null,
+  "updated_date": "2025-03-10 07:42:22",
+  "creation_date": "2025-03-05 07:41:41",
+  "expiration_date": "2026-03-05 07:41:41",
+  "name_servers": [
+    "johnny.ns.cloudflare.com",
+    "uma.ns.cloudflare.com"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "registrar-abuse@cloudflare.com",
+  "dnssec": "unsigned",
+  "name": "REDACTED",
+  "org": null,
+  "address": "REDACTED",
+  "city": "REDACTED",
+  "state": "hongkong",
+  "registrant_postal_code": "REDACTED",
+  "country": "CN"
+}
+Checking: carofficial.com
+{
+  "domain_name": "CAROFFICIAL.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-12-02 15:15:27",
+    "2024-12-02 10:15:25"
+  ],
+  "creation_date": [
+    "2005-12-02 03:05:30",
+    "2005-12-01 22:05:30"
+  ],
+  "expiration_date": [
+    "2025-12-02 03:05:30",
+    "2025-12-01 22:05:30"
+  ],
+  "name_servers": [
+    "NS63.DOMAINCONTROL.COM",
+    "NS64.DOMAINCONTROL.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: dealsoffers.net
+None
+Checking: car-deals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-suzuki.org
+None
+Checking: carsuzuki.org
+None
+Checking: suzuki-maruti.org
+None
+Checking: suzukiofficial.org
+None
+Checking: offers-maruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offersmaruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: caroffers.com
+{
+  "domain_name": "CAROFFERS.COM",
+  "registrar": "Rabbitsfoot.com LLC d/b/a Oxygen.nyc",
+  "registrar_url": "http://www.oxygen.nyc",
+  "reseller": "OxygenNYC LLC. https://oxygen.nyc/",
+  "whois_server": "www.whois.oxygen.nyc",
+  "referral_url": null,
+  "updated_date": [
+    "2022-08-30 23:55:58",
+    "2019-02-19 22:06:58"
+  ],
+  "creation_date": "2003-11-14 19:59:17",
+  "expiration_date": "2029-11-14 19:59:17",
+  "name_servers": [
+    "NS1.UNDEVELOPED.COM",
+    "NS2.UNDEVELOPED.COM"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientTransferProhibited - http://www.icann.org/epp#clientTransferProhibited"
+  ],
+  "emails": [
+    "dr@rbrand.com",
+    "abuse@oxygen.nyc",
+    "buyingdomains@rbrand.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Deepak Ramani",
+  "org": null,
+  "address": "1357 Broadway #601",
+  "city": "New York",
+  "state": "New York",
+  "registrant_postal_code": "10018",
+  "country": "US"
+}
+Checking: suzukimaruti.co.in
+{
+  "domain_name": "suzukimaruti.co.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-05-30 10:09:41.751000",
+    "2025-02-13 13:53:28"
+  ],
+  "creation_date": [
+    "2005-02-16 06:32:09.891000",
+    "2005-02-16 06:32:09"
+  ],
+  "expiration_date": [
+    "2026-02-16 06:32:09.891000",
+    "2026-02-16 06:32:09"
+  ],
+  "name_servers": [
+    "ns02.domaincontrol.com",
+    "ns01.domaincontrol.com"
+  ],
+  "organization": "Maruti Suzuki India Limited",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Haryana"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: deals-suzuki.org
+None
+Checking: suzukimaruti.com
+None
+Checking: maruticar.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-deals.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-car.net
+None
+Checking: offerssuzuki.org
+None
+Checking: offersdeals.biz
+None
+Checking: maruti-official.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-suzuki.in
+{
+  "domain_name": "maruti-suzuki.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-06-02 06:32:19.430000",
+    "2025-02-13 13:53:23"
+  ],
+  "creation_date": [
+    "2005-02-19 06:03:05.774000",
+    "2005-02-19 06:03:05"
+  ],
+  "expiration_date": [
+    "2026-02-19 06:03:05.774000",
+    "2026-02-19 06:03:05"
+  ],
+  "name_servers": [
+    "ns67.domaincontrol.com",
+    "ns68.domaincontrol.com"
+  ],
+  "organization": "Maruti Suzuki India Limited",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Haryana"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: deals-car.biz
+None
+Checking: dealsmaruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-maruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukioffers.net
+None
+Checking: car-offers.net
+None
+Checking: officialoffers.org
+{
+  "domain_name": "officialoffers.org",
+  "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+  "registrar_url": "http://www.publicdomainregistry.com",
+  "reseller": null,
+  "whois_server": "http://whois.publicdomainregistry.com",
+  "referral_url": null,
+  "updated_date": "2024-07-28 15:51:14",
+  "creation_date": "2024-07-23 15:51:13",
+  "expiration_date": "2025-07-23 15:51:13",
+  "name_servers": [
+    "ns226.hostgator.com.br",
+    "ns227.hostgator.com.br"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "abuse@publicdomainregistry.com",
+  "dnssec": "unsigned",
+  "name": "REDACTED",
+  "org": "N/A",
+  "address": "REDACTED",
+  "city": "REDACTED",
+  "state": "BA",
+  "registrant_postal_code": "REDACTED",
+  "country": "BR"
+}
+Checking: suzuki-maruti.com
+None
+Checking: offersofficial.biz
+None
+Checking: car-maruti.org
+None
+Checking: dealsmaruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialcar.org
+None
+Checking: carofficial.net
+{
+  "domain_name": "CAROFFICIAL.NET",
+  "registrar": "Squarespace Domains II LLC",
+  "registrar_url": "http://domains2.squarespace.com",
+  "reseller": null,
+  "whois_server": "whois.squarespace.domains",
+  "referral_url": null,
+  "updated_date": "2025-05-28 18:01:07",
+  "creation_date": "2023-04-16 17:51:30",
+  "expiration_date": "2025-04-16 17:51:30",
+  "name_servers": [
+    "NS-CLOUD-C1.GOOGLEDOMAINS.COM",
+    "NS-CLOUD-C2.GOOGLEDOMAINS.COM",
+    "NS-CLOUD-C3.GOOGLEDOMAINS.COM",
+    "NS-CLOUD-C4.GOOGLEDOMAINS.COM"
+  ],
+  "status": [
+    "clientHold https://icann.org/epp#clientHold",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "redemptionPeriod https://icann.org/epp#redemptionPeriod"
+  ],
+  "emails": "abuse-complaints@squarespace.com",
+  "dnssec": "signedDelegation",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: offersmaruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: dealsoffers.biz
+{
+  "domain_name": "dealsoffers.biz",
+  "domain__id": [
+    "REDACTED FOR PRIVACY",
+    "D18A1B8FD35414437B979814FE739639F-GDREG"
+  ],
+  "registrar": "NAMECHEAP INC",
+  "registrar_url": "http://www.namecheap.com",
+  "registrar_id": "1068",
+  "registrar_email": "abuse@namecheap.com",
+  "registrar_phone": [
+    "+1.6613102107",
+    "+1.9854014545"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "serverTransferProhibited https://icann.org/epp#serverTransferProhibited"
+  ],
+  "registrant_id": "REDACTED FOR PRIVACY",
+  "registrant_name": "REDACTED FOR PRIVACY",
+  "registrant_address": [
+    "REDACTED FOR PRIVACY",
+    "Kalkofnsvegur 2"
+  ],
+  "registrant_city": [
+    "REDACTED FOR PRIVACY",
+    "Reykjavik"
+  ],
+  "registrant_state_province": "Capital Region",
+  "registrant_postal_code": [
+    "REDACTED FOR PRIVACY",
+    "101"
+  ],
+  "registrant_country": "IS",
+  "registrant_country_code": null,
+  "registrant_phone_number": [
+    "REDACTED FOR PRIVACY",
+    "+354.4212434"
+  ],
+  "registrant_email": [
+    "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "fa35a8a47ba04890ac5f81c182d67ca2.protect@withheldforprivacy.com"
+  ],
+  "admin_id": "REDACTED FOR PRIVACY",
+  "admin_name": "REDACTED FOR PRIVACY",
+  "admin_organization": [
+    "REDACTED FOR PRIVACY",
+    "Privacy service provided by Withheld for Privacy ehf"
+  ],
+  "admin_address": [
+    "REDACTED FOR PRIVACY",
+    "Kalkofnsvegur 2"
+  ],
+  "admin_city": [
+    "REDACTED FOR PRIVACY",
+    "Reykjavik"
+  ],
+  "admin_state_province": [
+    "REDACTED FOR PRIVACY",
+    "Capital Region"
+  ],
+  "admin_postal_code": [
+    "REDACTED FOR PRIVACY",
+    "101"
+  ],
+  "admin_country": [
+    "REDACTED FOR PRIVACY",
+    "IS"
+  ],
+  "admin_phone_number": [
+    "REDACTED FOR PRIVACY",
+    "+354.4212434"
+  ],
+  "admin_email": [
+    "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "fa35a8a47ba04890ac5f81c182d67ca2.protect@withheldforprivacy.com"
+  ],
+  "tech_id": "REDACTED FOR PRIVACY",
+  "tech_name": "REDACTED FOR PRIVACY",
+  "tech_organization": [
+    "REDACTED FOR PRIVACY",
+    "Privacy service provided by Withheld for Privacy ehf"
+  ],
+  "tech_address": [
+    "REDACTED FOR PRIVACY",
+    "Kalkofnsvegur 2"
+  ],
+  "tech_city": [
+    "REDACTED FOR PRIVACY",
+    "Reykjavik"
+  ],
+  "tech_state_province": [
+    "REDACTED FOR PRIVACY",
+    "Capital Region"
+  ],
+  "tech_postal_code": [
+    "REDACTED FOR PRIVACY",
+    "101"
+  ],
+  "tech_country": [
+    "REDACTED FOR PRIVACY",
+    "IS"
+  ],
+  "tech_phone_number": [
+    "REDACTED FOR PRIVACY",
+    "+354.4212434"
+  ],
+  "tech_email": [
+    "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "fa35a8a47ba04890ac5f81c182d67ca2.protect@withheldforprivacy.com"
+  ],
+  "name_servers": [
+    "anna.ns.cloudflare.com",
+    "dom.ns.cloudflare.com"
+  ],
+  "creation_date": [
+    "2024-10-18 09:21:25",
+    "2024-10-18 09:21:25.770000"
+  ],
+  "expiration_date": "2025-10-18 09:21:25.770000",
+  "updated_date": [
+    "2024-12-12 12:34:44",
+    "0001-01-01 00:00:00"
+  ]
+}
+Checking: offers-suzuki.biz
+None
+Checking: dealsofficial.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-offers.com
+None
+Checking: caroffers.org
+None
+Checking: official-deals.biz
+None
+Checking: maruti-suzuki.co.in
+{
+  "domain_name": "maruti-suzuki.co.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-05-30 10:09:29.995000",
+    "2025-02-13 13:53:31"
+  ],
+  "creation_date": [
+    "2005-02-19 06:03:06.778000",
+    "2005-02-19 06:03:06"
+  ],
+  "expiration_date": [
+    "2026-02-19 06:03:06.778000",
+    "2026-02-19 06:03:06"
+  ],
+  "name_servers": [
+    "ns67.domaincontrol.com",
+    "ns68.domaincontrol.com"
+  ],
+  "organization": "Maruti Suzuki India Limited",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Haryana"
+  ],
+  "status": [
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: suzuki-deals.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-official.biz
+None
+Checking: offerscar.org
+None
+Checking: car-official.com
+{
+  "domain_name": "CAR-OFFICIAL.COM",
+  "registrar": "Go France Domains, LLC",
+  "registrar_url": [
+    "http://www.gofrancedomains.com",
+    "https://www.gofrancedomains.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-03-24 04:41:33",
+    "2025-03-23 23:41:32"
+  ],
+  "creation_date": [
+    "2022-04-07 18:25:20",
+    "2022-04-07 13:25:20"
+  ],
+  "expiration_date": [
+    "2026-04-07 18:25:20",
+    "2026-04-07 13:25:20"
+  ],
+  "name_servers": [
+    "NS5.AFTERNIC.COM",
+    "NS6.AFTERNIC.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: car-official.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzuki-official.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutioffers.biz
+None
+Checking: dealssuzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-official.com
+{
+  "domain_name": "DEALS-OFFICIAL.COM",
+  "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+  "registrar_url": "http://www.publicdomainregistry.com",
+  "reseller": null,
+  "whois_server": "whois.PublicDomainRegistry.com",
+  "referral_url": null,
+  "updated_date": "2025-05-28 07:46:51",
+  "creation_date": "2024-05-27 23:01:45",
+  "expiration_date": "2026-05-27 23:01:45",
+  "name_servers": [
+    "DNS10.PARKPAGE.FOUNDATIONAPI.COM",
+    "DNS11.PARKPAGE.FOUNDATIONAPI.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "abuse-contact@publicdomainregistry.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: maruticar.biz
+None
+Checking: dealscar.org
+None
+Checking: official-offers.biz
+None
+Checking: suzukioffers.com
+{
+  "domain_name": "SUZUKIOFFERS.COM",
+  "registrar": "Network Solutions, LLC",
+  "registrar_url": "http://networksolutions.com",
+  "reseller": null,
+  "whois_server": "whois.networksolutions.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-10-21 16:10:53",
+    "2024-10-21 16:11:19"
+  ],
+  "creation_date": "2013-09-09 21:09:54",
+  "expiration_date": "2026-09-09 21:09:54",
+  "name_servers": [
+    "NS69.WORLDNIC.COM",
+    "NS70.WORLDNIC.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "domain.operations@web.com",
+    "webadmin@suz.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Suzuki Marine USA, LLC",
+  "org": "Suzuki Marine USA, LLC",
+  "address": "3251 E IMPERIAL HWY",
+  "city": "BREA",
+  "state": "CA",
+  "registrant_postal_code": "92821-6722",
+  "country": "US"
+}
+Checking: car-maruti.com
+None
+Checking: official-deals.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: carmaruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offersofficial.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-deals.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-suzuki.net
+None
+Checking: offersmaruti.biz
+None
+Checking: car-maruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzuki-maruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutideals.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutisuzuki.net
+None
+Checking: officialcar.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialdeals.net
+None
+Checking: suzuki-deals.net
+None
+Checking: offersofficial.org
+None
+Checking: official-maruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukimaruti.net
+None
+Checking: suzukioffers.org
+None
+Checking: offers-official.com
+None
+Checking: maruti-offers.biz
+None
+Checking: offers-maruti.com
+None
+Checking: suzukicar.com
+{
+  "domain_name": "SUZUKICAR.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-05-15 20:40:16",
+    "2025-05-15 15:40:13"
+  ],
+  "creation_date": [
+    "2004-06-04 18:37:01",
+    "2004-06-04 13:37:01"
+  ],
+  "expiration_date": [
+    "2026-06-04 18:37:01",
+    "2026-06-04 13:37:01"
+  ],
+  "name_servers": [
+    "NS1.NAMEFIND.COM",
+    "NS2.NAMEFIND.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": [
+    "abuse@godaddy.com",
+    "admin@namefind.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Domain Administrator",
+  "org": "NameFind LLC",
+  "address": "2150 E Warner Rd",
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85284",
+  "country": "US"
+}
+Checking: offers-maruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offerscar.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-suzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-offers.com
+{
+  "domain_name": "DEALS-OFFERS.COM",
+  "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+  "registrar_url": "http://www.publicdomainregistry.com",
+  "reseller": null,
+  "whois_server": "whois.PublicDomainRegistry.com",
+  "referral_url": null,
+  "updated_date": "2025-03-19 02:32:10",
+  "creation_date": "2025-03-19 02:32:08",
+  "expiration_date": "2026-03-19 02:32:08",
+  "name_servers": [
+    "NS952.HOSTGATOR.COM.BR",
+    "NS953.HOSTGATOR.COM.BR"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "abuse-contact@publicdomainregistry.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: marutideals.biz
+None
+Checking: officialsuzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-car.biz
+None
+Checking: maruticar.net
+None
+Checking: suzukiofficial.net
+None
+Checking: official-maruti.biz
+None
+Checking: offers-deals.biz
+None
+Checking: offerscar.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-official.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offersdeals.com
+{
+  "domain_name": "OFFERSDEALS.COM",
+  "registrar": "Network Solutions, LLC",
+  "registrar_url": "http://networksolutions.com",
+  "reseller": null,
+  "whois_server": "whois.networksolutions.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-07-09 20:23:55",
+    "2024-05-15 05:28:12"
+  ],
+  "creation_date": "2005-12-01 00:53:06",
+  "expiration_date": "2025-12-01 00:53:06",
+  "name_servers": [
+    "NS1.DOMAINEASY.COM",
+    "NS2.DOMAINEASY.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "domain.operations@web.com",
+    "dataprotected@maskeddetails.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Statutory Masking Enabled",
+  "org": "Statutory Masking Enabled",
+  "address": "Statutory Masking Enabled",
+  "city": "Statutory Masking Enabled",
+  "state": "Malta",
+  "registrant_postal_code": "Statutory Masking Enabled",
+  "country": "MT"
+}
+Checking: officialoffers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-official.net
+None
+Checking: offerssuzuki.net
+None
+Checking: officialmaruti.net
+None
+Checking: officialdeals.org
+{
+  "domain_name": "officialdeals.org",
+  "registrar": "NAMECHEAP INC",
+  "registrar_url": "http://www.namecheap.com",
+  "reseller": "NAMECHEAP INC",
+  "whois_server": "whois.namecheap.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-08-17 06:34:35",
+    "2024-08-12 06:33:46.220000"
+  ],
+  "creation_date": [
+    "2022-09-06 09:07:57",
+    "2022-09-06 09:07:57.030000"
+  ],
+  "expiration_date": [
+    "2025-09-06 09:07:57",
+    "2025-09-06 09:07:57.030000"
+  ],
+  "name_servers": [
+    "albert.ns.cloudflare.com",
+    "jewel.ns.cloudflare.com"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "abuse@namecheap.com",
+    "30fa738f1a5a451f98b5f2cf4b7cf9a0.protect@withheldforprivacy.com"
+  ],
+  "dnssec": "unsigned",
+  "name": [
+    "REDACTED",
+    "Redacted for Privacy"
+  ],
+  "org": "Privacy service provided by Withheld for Privacy ehf",
+  "address": [
+    "REDACTED",
+    "Kalkofnsvegur 2"
+  ],
+  "city": [
+    "REDACTED",
+    "Reykjavik"
+  ],
+  "state": "Capital Region",
+  "registrant_postal_code": [
+    "REDACTED",
+    "101"
+  ],
+  "country": "IS"
+}
+Checking: dealsoffers.org
+None
+Checking: offersdeals.in
+{
+  "domain_name": "offersdeals.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-05-31 11:18:56.518000",
+    "2024-12-19 12:21:42"
+  ],
+  "creation_date": [
+    "2024-12-19 12:21:41.458000",
+    "2024-12-19 12:21:41"
+  ],
+  "expiration_date": [
+    "2027-12-19 12:21:41.458000",
+    "2027-12-19 12:21:41"
+  ],
+  "name_servers": [
+    "ns36.domaincontrol.com",
+    "ns35.domaincontrol.com"
+  ],
+  "organization": null,
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Delhi"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: caroffers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukicar.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: dealscar.com
+{
+  "domain_name": "DEALSCAR.COM",
+  "registrar": "Soldierofonedomains.com, LLC",
+  "registrar_url": "http://www.networksolutions.com",
+  "reseller": null,
+  "whois_server": "whois.web.com",
+  "referral_url": null,
+  "updated_date": "2025-03-14 21:20:35",
+  "creation_date": "2025-01-07 19:29:49",
+  "expiration_date": "2026-01-07 19:29:49",
+  "name_servers": [
+    "NS1.AFTERNIC.COM",
+    "NS2.AFTERNIC.COM"
+  ],
+  "status": [
+    "ok https://icann.org/epp#ok",
+    "ok http://icann.org/epp#OK"
+  ],
+  "emails": [
+    "abuse@web.com",
+    "dataprotected@maskeddetails.com",
+    "domain.operations@web.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Statutory Masking Enabled",
+  "org": "Statutory Masking Enabled",
+  "address": "Statutory Masking Enabled",
+  "city": "Statutory Masking Enabled",
+  "state": "ALPES MARITIMES",
+  "registrant_postal_code": "Statutory Masking Enabled",
+  "country": "FR"
+}
+Checking: carmaruti.biz
+None
+Checking: marutioffers.com
+None
+Checking: suzukideals.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialcar.net
+None
+Checking: maruticar.com
+{
+  "domain_name": "MARUTICAR.COM",
+  "registrar": "NameCheap, Inc.",
+  "registrar_url": "http://www.namecheap.com",
+  "reseller": null,
+  "whois_server": "whois.namecheap.com",
+  "referral_url": null,
+  "updated_date": "2024-09-19 12:07:08",
+  "creation_date": "2023-10-03 15:30:16",
+  "expiration_date": "2025-10-03 15:30:16",
+  "name_servers": [
+    "DNS1.REGISTRAR-SERVERS.COM",
+    "DNS2.REGISTRAR-SERVERS.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "abuse@namecheap.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: carmaruti.com
+None
+Checking: offers-deals.org
+None
+Checking: cardeals.in
+{
+  "domain_name": "cardeals.in",
+  "registrar": "Spaceship, Inc.",
+  "registrar_url": [
+    "https://www.spaceship.com/",
+    "https://www.spaceship.com"
+  ],
+  "registrar_iana": "3862",
+  "updated_date": [
+    "2025-05-28 21:57:50.532000",
+    "2024-05-04 15:01:14"
+  ],
+  "creation_date": [
+    "2012-05-01 20:03:26.087000",
+    "2012-05-01 20:03:26"
+  ],
+  "expiration_date": [
+    "2026-05-01 20:03:26.087000",
+    "2025-05-01 20:03:26"
+  ],
+  "name_servers": [
+    "launch1.spaceship.net",
+    "launch2.spaceship.net"
+  ],
+  "organization": null,
+  "state": "REDACTED FOR PRIVACY",
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "autoRenewPeriod https://icann.org/epp#autoRenewPeriod"
+  ],
+  "emails": [
+    "registry@spaceship.com",
+    "abuse@spaceship.com"
+  ],
+  "country": "IN",
+  "dnssec": [
+    "signedDelegation",
+    "signed"
+  ]
+}
+Checking: suzukimaruti.in
+{
+  "domain_name": "suzukimaruti.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-06-02 06:32:34.781000",
+    "2025-02-13 13:53:20"
+  ],
+  "creation_date": [
+    "2005-02-16 06:32:08.098000",
+    "2005-02-16 06:32:08"
+  ],
+  "expiration_date": [
+    "2026-02-16 06:32:08.098000",
+    "2026-02-16 06:32:08"
+  ],
+  "name_servers": [
+    "ns67.domaincontrol.com",
+    "ns68.domaincontrol.com"
+  ],
+  "organization": "Maruti Suzuki India Limited",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Haryana"
+  ],
+  "status": [
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: dealsofficial.biz
+None
+Checking: maruti-official.org
+None
+Checking: suzuki-deals.com
+None
+Checking: suzukioffers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: dealscar.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: cardeals.com
+{
+  "domain_name": "CARDEALS.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-12-11 16:01:37",
+    "2024-12-11 11:01:35"
+  ],
+  "creation_date": [
+    "1995-12-11 05:00:00",
+    "1995-12-11 00:00:00"
+  ],
+  "expiration_date": [
+    "2025-12-10 05:00:00",
+    "2025-12-10 00:00:00"
+  ],
+  "name_servers": [
+    "DROPTHISHOST-4716470A-2011-4013-B65F-1621AC39186D.EMPTY.AS112.ARPA",
+    "DROPTHISHOST-C35CE098-B1CA-4B72-AB42-6E0DD6959361.EMPTY.AS112.ARPA"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: marutideals.com
+None
+Checking: deals-offers.org
+None
+Checking: dealssuzuki.com
+None
+Checking: offers-official.org
+None
+Checking: offerssuzuki.com
+None
+Checking: maruti-car.biz
+None
+Checking: carmaruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-offers.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-suzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offersmaruti.com
+None
+Checking: maruticar.org
+None
+Checking: marutiofficial.biz
+None
+Checking: suzuki-official.org
+None
+Checking: marutisuzuki.co.in
+{
+  "domain_name": "marutisuzuki.co.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-05-30 10:09:35.704000",
+    "2025-02-13 13:53:25"
+  ],
+  "creation_date": [
+    "2005-02-16 06:31:21.196000",
+    "2005-02-16 06:31:21"
+  ],
+  "expiration_date": [
+    "2026-02-16 06:31:21.196000",
+    "2026-02-16 06:31:21"
+  ],
+  "name_servers": [
+    "ns46.domaincontrol.com",
+    "ns45.domaincontrol.com"
+  ],
+  "organization": "Maruti Suzuki India Limited",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Haryana"
+  ],
+  "status": [
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: suzukicar.net
+None
+Checking: carsuzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-deals.com
+{
+  "domain_name": "OFFERS-DEALS.COM",
+  "registrar": "HOSTINGER operations, UAB",
+  "registrar_url": [
+    "http://www.hostinger.com",
+    "https://www.hostinger.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.hostinger.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-06-18 07:22:27",
+    "2024-06-18 07:22:32"
+  ],
+  "creation_date": "2023-07-15 07:19:59",
+  "expiration_date": "2025-07-15 07:19:59",
+  "name_servers": [
+    "LLOYD.NS.CLOUDFLARE.COM",
+    "RAFE.NS.CLOUDFLARE.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "abuse-tracker@hostinger.com",
+    "contact@privacyprotect.org",
+    "abuse@hostinger.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Domain Admin",
+  "org": "Privacy Protect, LLC (PrivacyProtect.org)",
+  "address": "10 Corporate Drive",
+  "city": "Burlington",
+  "state": "MA",
+  "registrant_postal_code": "01803",
+  "country": "US"
+}
+Checking: dealsmaruti.biz
+None
+Checking: offers-car.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-offers.in
+{
+  "domain_name": "car-offers.in",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "registrar_iana": "146",
+  "updated_date": [
+    "2025-06-02 15:18:40.859000",
+    "2025-03-19 05:23:56"
+  ],
+  "creation_date": [
+    "2025-03-19 05:23:55.506000",
+    "2025-03-19 05:23:55"
+  ],
+  "expiration_date": [
+    "2026-03-19 05:23:55.506000",
+    "2026-03-19 05:23:55"
+  ],
+  "name_servers": [
+    "ns56.domaincontrol.com",
+    "ns55.domaincontrol.com"
+  ],
+  "organization": "mck",
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Tamil Nadu"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited"
+  ],
+  "emails": [
+    "reg_admin@godaddy.com",
+    "abuse@godaddy.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: suzukicar.org
+None
+Checking: officialdeals.in
+{
+  "domain_name": "officialdeals.in",
+  "registrar": "NAMECHEAP INC",
+  "registrar_url": [
+    "https://www.namecheap.com",
+    "http://www.namecheap.com"
+  ],
+  "registrar_iana": "1068",
+  "updated_date": [
+    "2025-05-29 18:48:04.701000",
+    "2024-04-28 11:31:33.640000"
+  ],
+  "creation_date": [
+    "2014-11-28 19:35:21.569000",
+    "2014-11-28 19:35:21.560000"
+  ],
+  "expiration_date": [
+    "2025-11-28 19:35:21.569000",
+    "2025-11-28 19:35:21.560000"
+  ],
+  "name_servers": [
+    "ns05.domaincontrol.com",
+    "ns06.domaincontrol.com"
+  ],
+  "organization": [
+    "Privacy service provided by Withheld for Privacy ehf",
+    "Redacted for Privacy Purposes"
+  ],
+  "state": [
+    "REDACTED FOR PRIVACY",
+    "Uttar Pradesh"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "serverTransferProhibited https://icann.org/epp#serverTransferProhibited",
+    "transferPeriod https://icann.org/epp#transferPeriod"
+  ],
+  "emails": [
+    "support@namecheap.com",
+    "abuse@namecheap.com"
+  ],
+  "country": "IN",
+  "dnssec": "unsigned"
+}
+Checking: official-suzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-offers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-official.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-suzuki.com
+None
+Checking: offerssuzuki.biz
+None
+Checking: marutioffers.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialcar.com
+{
+  "domain_name": "OFFICIALCAR.COM",
+  "registrar": "NAMECHEAP INC",
+  "registrar_url": "http://www.namecheap.com",
+  "reseller": "NAMECHEAP INC",
+  "whois_server": "whois.namecheap.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-04-30 14:13:45",
+    "2024-04-30 14:11:17"
+  ],
+  "creation_date": "2002-04-07 18:23:44",
+  "expiration_date": "2026-04-07 18:23:44",
+  "name_servers": [
+    "NS.BUYDOMAINS.COM",
+    "THIS-DOMAIN-FOR-SALE.COM"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "transferPeriod https://icann.org/epp#transferPeriod"
+  ],
+  "emails": [
+    "abuse@namecheap.com",
+    "0208c86a6bbd43edb9a98443a6a71fd6.protect@withheldforprivacy.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Redacted for Privacy",
+  "org": "Privacy service provided by Withheld for Privacy ehf",
+  "address": "Kalkofnsvegur 2",
+  "city": "Reykjavik",
+  "state": "Capital Region",
+  "registrant_postal_code": "101",
+  "country": "IS"
+}
+Checking: suzuki-maruti.biz
+None
+Checking: marutiofficial.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutideals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: cardeals.net
+{
+  "domain_name": "CARDEALS.NET",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2023-10-11 20:57:31",
+    "2023-10-11 15:57:30"
+  ],
+  "creation_date": [
+    "1998-10-09 04:00:00",
+    "1998-10-08 23:00:00"
+  ],
+  "expiration_date": [
+    "2025-10-08 04:00:00",
+    "2025-10-07 23:00:00"
+  ],
+  "name_servers": [
+    "NS11.DOMAINCONTROL.COM",
+    "NS12.DOMAINCONTROL.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: dealssuzuki.org
+None
+Checking: maruticar.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialoffers.com
+{
+  "domain_name": "OFFICIALOFFERS.COM",
+  "registrar": "ANNULET, INC",
+  "registrar_url": "http://www.annulet.com",
+  "reseller": null,
+  "whois_server": "whois.annulet.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-07-06 07:01:51",
+    "2024-08-22 11:05:24"
+  ],
+  "creation_date": [
+    "2005-07-05 04:18:11",
+    "2005-07-05 04:00:00"
+  ],
+  "expiration_date": [
+    "2025-07-05 04:18:11",
+    "2025-07-05 04:00:00"
+  ],
+  "name_servers": [
+    "NS.BUYDOMAINS.COM",
+    "THIS-DOMAIN-FOR-SALE.COM"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientTransferProhibited  http://www.icann.org/epp#clientTransferProhibited"
+  ],
+  "emails": [
+    "domain.operations@web.com",
+    "abuse@ANNULET.com",
+    "brokerage@buydomains.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "This Domain For Sale Worldwide 3392225132",
+  "org": "BuyDomains.com",
+  "address": "5335 Gate Parkway",
+  "city": "Jacksonville",
+  "state": "FL",
+  "registrant_postal_code": "32256",
+  "country": "US"
+}
+Checking: offers-deals.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offers-official.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-offers.org
+None
+Checking: maruti-suzuki.org
+None
+Checking: officialsuzuki.org
+None
+Checking: carofficial.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-suzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-official.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutiofficial.net
+None
+Checking: officialcar.biz
+None
+Checking: offers-maruti.net
+None
+Checking: carofficial.org
+None
+Checking: suzukimaruti.org
+None
+Checking: car-offers.com
+{
+  "domain_name": "CAR-OFFERS.COM",
+  "registrar": "NAMECHEAP INC",
+  "registrar_url": "http://www.namecheap.com",
+  "reseller": "NAMECHEAP INC",
+  "whois_server": "whois.namecheap.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-04-01 18:05:03",
+    "0001-01-01 00:00:00"
+  ],
+  "creation_date": "2025-03-07 19:21:58",
+  "expiration_date": "2026-03-07 19:21:58",
+  "name_servers": [
+    "NS1.CAR-OFFERS.COM",
+    "NS2.CAR-OFFERS.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": [
+    "abuse@namecheap.com",
+    "ridealign@gmail.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Payam Harandi",
+  "org": "RideAlign",
+  "address": "23522 Longmeadow",
+  "city": "Mission Viejo",
+  "state": "CA",
+  "registrant_postal_code": "92692",
+  "country": "US"
+}
+Checking: offersdeals.org
+None
+Checking: official-suzuki.net
+None
+Checking: deals-suzuki.net
+None
+Checking: marutisuzuki.biz
+None
+Checking: offersofficial.com
+None
+Checking: official-offers.com
+{
+  "domain_name": "OFFICIAL-OFFERS.COM",
+  "registrar": "GoDaddy.com, LLC",
+  "registrar_url": [
+    "http://www.godaddy.com",
+    "https://www.godaddy.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.godaddy.com",
+  "referral_url": null,
+  "updated_date": [
+    "2024-10-08 00:56:35",
+    "2024-06-12 11:45:42"
+  ],
+  "creation_date": [
+    "2018-06-11 20:37:15",
+    "2018-06-11 15:37:15"
+  ],
+  "expiration_date": [
+    "2025-06-11 20:37:15",
+    "2025-06-11 15:37:15"
+  ],
+  "name_servers": [
+    "NS3.AFTERNIC.COM",
+    "NS4.AFTERNIC.COM"
+  ],
+  "status": [
+    "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+    "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+  ],
+  "emails": "abuse@godaddy.com",
+  "dnssec": "unsigned",
+  "name": "Registration Private",
+  "org": "Domains By Proxy, LLC",
+  "address": [
+    "DomainsByProxy.com",
+    "100 S. Mill Ave, Suite 1600"
+  ],
+  "city": "Tempe",
+  "state": "Arizona",
+  "registrant_postal_code": "85281",
+  "country": "US"
+}
+Checking: suzuki-offers.biz
+None
+Checking: maruti-deals.net
+None
+Checking: offersofficial.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-suzuki.net
+None
+Checking: official-deals.net
+None
+Checking: car-official.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: dealsmaruti.org
+None
+Checking: deals-maruti.net
+None
+Checking: marutideals.org
+None
+Checking: suzukideals.net
+None
+Checking: suzuki-maruti.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: car-maruti.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutioffers.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: suzukicar.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offersdeals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-car.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: dealssuzuki.biz
+None
+Checking: official-suzuki.biz
+None
+Checking: suzuki-official.com
+None
+Checking: suzukiofficial.biz
+None
+Checking: deals-car.org
+None
+Checking: carsuzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-official.org
+None
+Checking: offers-car.net
+None
+Checking: maruti-offers.org
+None
+Checking: offerssuzuki.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-car.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-suzuki.org
+None
+Checking: offers-deals.net
+None
+Checking: officialsuzuki.biz
+None
+Checking: maruti-deals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: marutisuzuki.org
+None
+Checking: officialcar.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offerscar.com
+{
+  "domain_name": "OFFERSCAR.COM",
+  "registrar": "TurnCommerce, Inc. DBA NameBright.com",
+  "registrar_url": [
+    "http://www.NameBright.com",
+    "https://www.NameBright.com"
+  ],
+  "reseller": null,
+  "whois_server": "whois.namebright.com",
+  "referral_url": null,
+  "updated_date": [
+    "2025-05-29 09:36:31",
+    "2025-05-29 09:36:31.351000"
+  ],
+  "creation_date": "2017-04-18 14:10:05",
+  "expiration_date": "2025-04-18 14:10:05",
+  "name_servers": [
+    "EXPIRED1.NAMEBRIGHTDNS.COM",
+    "EXPIRED2.NAMEBRIGHTDNS.COM"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "redemptionPeriod https://icann.org/epp#redemptionPeriod",
+    "clientTransferProhibited https://www.icann.org/epp#clientTransferProhibited"
+  ],
+  "emails": [
+    "support@namebright.com",
+    "abuse@NameBright.com",
+    "OffersCar.com@NameBrightPrivacy.com"
+  ],
+  "dnssec": "unsigned",
+  "name": "Redacted for GDPR privacy",
+  "org": "Redacted for GDPR privacy",
+  "address": "Redacted for GDPR privacy, Redacted for GDPR privacy",
+  "city": "Redacted for GDPR privacy",
+  "state": "CO",
+  "registrant_postal_code": "Redacted for GDPR privacy",
+  "country": "US"
+}
+Checking: deals-offers.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialsuzuki.com
+None
+Checking: car-maruti.biz
+None
+Checking: maruti-deals.biz
+None
+Checking: carofficial.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: offerssuzuki.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: official-deals.co.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: officialsuzuki.net
+None
+Checking: officialoffers.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: maruti-suzuki.biz
+None
+Checking: officialoffers.biz
+None
+Checking: dealscar.biz
+None
+Checking: maruti-deals.com
+None
+Checking: offers-official.net
+{
+  "domain_name": "OFFERS-OFFICIAL.NET",
+  "registrar": "HOSTINGER operations, UAB",
+  "registrar_url": "http://www.hostinger.com",
+  "reseller": null,
+  "whois_server": "whois.hostinger.com",
+  "referral_url": null,
+  "updated_date": "2024-10-18 16:49:44",
+  "creation_date": "2024-10-18 16:49:43",
+  "expiration_date": "2026-10-18 16:49:43",
+  "name_servers": [
+    "NS1.DNS-PARKING.COM",
+    "NS2.DNS-PARKING.COM"
+  ],
+  "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+  "emails": "abuse-tracker@hostinger.com",
+  "dnssec": "unsigned",
+  "name": null,
+  "org": null,
+  "address": null,
+  "city": null,
+  "state": null,
+  "registrant_postal_code": null,
+  "country": null
+}
+Checking: suzuki-car.in
+{
+  "domain_name": null,
+  "registrar": null,
+  "registrar_url": null,
+  "registrar_iana": null,
+  "updated_date": null,
+  "creation_date": null,
+  "expiration_date": null,
+  "name_servers": null,
+  "organization": null,
+  "state": null,
+  "status": null,
+  "emails": null,
+  "country": null,
+  "dnssec": null
+}
+Checking: deals-maruti.com
+None
+Checking: deals-car.com
+None
+
