@@ -1,0 +1,148 @@
+domain,nameservers,sld,tld,residual,closest_official_edits,len_sld,n_hyphens,digit_ratio,has_maruti,has_suzuki,has_both_brands,has_model_name,has_lure_word,residual_empty,residual_len,max_sim_to_official,tld_risky,ns_provider,ns_parking
+auto-suzuki.info,"['ns1048.ui-dns.biz', 'ns1048.ui-dns.com', 'ns1048.ui-dns.de', 'ns1048.ui-dns.org']",auto-suzuki,info,auto,3,11,1,0.0,0,1,0,0,0,0,4,0.8181818181818182,1,ui-dns.biz,0
+delhi-maruti-643568360.click,"['ns15.abovedomains.com', 'ns16.abovedomains.com']",delhi-maruti-643568360,click,delhi,14,22,2,0.4090909090909091,1,0,0,0,0,0,5,0.375,1,abovedomains.com,1
+houseofmaruti.info,['ns47.domaincontrol.com'],houseofmaruti,info,houseof,11,13,0,0.0,1,0,0,0,0,0,7,0.48,1,domaincontrol.com,0
+lovesuzuki.xyz,"['ns23.domaincontrol.com', 'ns24.domaincontrol.com']",lovesuzuki,xyz,love,6,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,domaincontrol.com,0
+maruti.info,['dns1.bigrock.in'],maruti,info,,6,6,0,0.0,1,0,0,0,0,1,0,0.6666666666666666,1,bigrock.in,0
+maruti365.xyz,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",maruti365,xyz,,6,9,0,0.3333333333333333,1,0,0,0,0,1,0,0.5714285714285714,1,googledomains.com,0
+marutibook.xyz,"['ns-cloud-c1.googledomains.com', 'ns-cloud-c2.googledomains.com', 'ns-cloud-c3.googledomains.com', 'ns-cloud-c4.googledomains.com']",marutibook,xyz,book,5,10,0,0.0,1,0,0,0,1,0,4,0.6363636363636364,1,googledomains.com,0
+marutidoorworld.info,['ns1.heroxhost.com'],marutidoorworld,info,doorworld,9,15,0,0.0,1,0,0,0,0,0,9,0.4444444444444444,1,heroxhost.com,0
+marutienterprise.info,['kuna1117639.mercury.orderbox-dns.com'],marutienterprise,info,enterprise,9,16,0,0.0,1,0,0,0,0,0,10,0.5,1,orderbox-dns.com,0
+marutienterprise.xyz,"['ns77.domaincontrol.com', 'ns78.domaincontrol.com']",marutienterprise,xyz,enterprise,9,16,0,0.0,1,0,0,0,0,0,10,0.5,1,domaincontrol.com,0
+marutigroup.xyz,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",marutigroup,xyz,group,5,11,0,0.0,1,0,0,0,0,0,5,0.6086956521739131,1,dns-parking.com,1
+marutiinterntonal.info,['ns03.domaincontrol.com'],marutiinterntonal,info,interntonal,11,17,0,0.0,1,0,0,0,0,0,11,0.5789473684210527,1,domaincontrol.com,0
+marutikumar.xyz,"['ns1.dns-expired.com', 'ns2.dns-expired.com']",marutikumar,xyz,kumar,5,11,0,0.0,1,0,0,0,0,0,5,0.6086956521739131,1,dns-expired.com,0
+marutilicservice.info,['ns46.domaincontrol.com'],marutilicservice,info,licservice,9,16,0,0.0,1,0,0,0,1,0,10,0.5,1,domaincontrol.com,0
+marutinesu.xyz,"['dns1.onamae.com', 'dns2.onamae.com']",marutinesu,xyz,nesu,5,10,0,0.0,1,0,0,0,0,0,4,0.7272727272727273,1,onamae.com,0
+marutisports.xyz,"['ns65.domaincontrol.com', 'ns66.domaincontrol.com']",marutisports,xyz,sports,5,12,0,0.0,1,0,0,0,0,0,6,0.5833333333333334,1,domaincontrol.com,0
+marutistudio.info,['ns47.domaincontrol.com'],marutistudio,info,studio,4,12,0,0.0,1,0,0,0,0,0,6,0.75,1,domaincontrol.com,0
+marutistudio.xyz,"['ns29.domaincontrol.com', 'ns30.domaincontrol.com']",marutistudio,xyz,studio,4,12,0,0.0,1,0,0,0,0,0,6,0.75,1,domaincontrol.com,0
+marutisuzuki.info,['ns47.domaincontrol.com'],marutisuzuki,info,,0,12,0,0.0,1,1,1,0,0,1,0,1.0,1,domaincontrol.com,0
+marutisuzuki.xyz,"['ns35.domaincontrol.com', 'ns36.domaincontrol.com']",marutisuzuki,xyz,,0,12,0,0.0,1,1,1,0,0,1,0,1.0,1,domaincontrol.com,0
+marutisuzukicafe.info,['ns53.domaincontrol.com'],marutisuzukicafe,info,cafe,4,16,0,0.0,1,1,1,0,0,0,4,0.8571428571428571,1,domaincontrol.com,0
+marutisuzukitruevalue.info,['ns1.net4india.com'],marutisuzukitruevalue,info,truevalue,0,21,0,0.0,1,1,1,0,1,0,9,1.0,1,net4india.com,0
+marutitechnologies.info,['ns2.dns-parking.com'],marutitechnologies,info,technologies,11,18,0,0.0,1,0,0,0,0,0,12,0.5128205128205128,1,dns-parking.com,1
+masahiro-suzuki.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",masahiro-suzuki,info,masahiro,5,15,1,0.0,0,1,0,0,0,0,8,0.6923076923076923,1,ne.jp,0
+ride-suzuki.info,"['ns21.domaincontrol.com', 'ns22.domaincontrol.com']",ride-suzuki,info,ride,5,11,1,0.0,0,1,0,0,0,0,4,0.7272727272727273,1,domaincontrol.com,0
+suzuki-ac.info,"['ns-1140.awsdns-14.org', 'ns-1656.awsdns-15.co.uk', 'ns-384.awsdns-48.com', 'ns-719.awsdns-25.net']",suzuki-ac,info,ac,8,9,1,0.0,0,1,0,0,0,0,2,0.6,1,awsdns-14.org,0
+suzuki-alto.info,"['cora.ns.cloudflare.com', 'kyrie.ns.cloudflare.com']",suzuki-alto,info,alto,10,11,1,0.0,0,1,0,1,0,0,4,0.5454545454545454,1,cloudflare.com,0
+suzuki-ballet.info,"['ns1.value-domain.com', 'ns2.value-domain.com', 'ns3.value-domain.com', 'ns4.value-domain.com', 'ns5.value-domain.com']",suzuki-ballet,info,ballet,10,13,1,0.0,0,1,0,0,0,0,6,0.5454545454545454,1,value-domain.com,0
+suzuki-boulevard-c90.info,"['ns07.domaincontrol.com', 'ns08.domaincontrol.com']",suzuki-boulevard-c90,info,boulevard c,14,20,2,0.1,0,1,0,0,0,0,10,0.5128205128205128,1,domaincontrol.com,0
+suzuki-c.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-c,info,c,7,8,1,0.0,0,1,0,0,0,0,1,0.631578947368421,1,wixdns.net,0
+suzuki-cl.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzuki-cl,info,cl,8,9,1,0.0,0,1,0,0,0,0,2,0.6,1,ne.jp,0
+suzuki-clinic.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-clinic,info,clinic,10,13,1,0.0,0,1,0,0,0,0,6,0.5,1,wixdns.net,0
+suzuki-days.info,"['docks17.rzone.de', 'shades14.rzone.de']",suzuki-days,info,days,10,11,1,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,rzone.de,0
+suzuki-dc.info,"['ns.namedserver.net', 'ns2.namedserver.net']",suzuki-dc,info,dc,8,9,1,0.0,0,1,0,0,0,0,2,0.6,1,namedserver.net,0
+suzuki-denki.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",suzuki-denki,info,denki,8,12,1,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,dnsv.jp,0
+suzuki-dent.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",suzuki-dent,info,dent,10,11,1,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,value-domain.com,0
+suzuki-dental.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",suzuki-dental,info,dental,10,13,1,0.0,0,1,0,0,0,0,6,0.5454545454545454,1,value-domain.com,0
+suzuki-digital.info,"['ns33.domaincontrol.com', 'ns34.domaincontrol.com']",suzuki-digital,info,digital,11,14,1,0.0,0,1,0,0,0,0,7,0.5294117647058824,1,domaincontrol.com,0
+suzuki-ent.info,"['ns1.xserver.jp', 'ns2.xserver.jp', 'ns3.xserver.jp', 'ns4.xserver.jp', 'ns5.xserver.jp']",suzuki-ent,info,ent,9,10,1,0.0,0,1,0,0,0,0,3,0.5714285714285714,1,xserver.jp,0
+suzuki-family.info,"['ns1.star-domain.jp', 'ns2.star-domain.jp', 'ns3.star-domain.jp']",suzuki-family,info,family,10,13,1,0.0,0,1,0,0,0,0,6,0.5,1,star-domain.jp,0
+suzuki-glass.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-glass,info,glass,10,12,1,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,wixdns.net,0
+suzuki-grandvitara.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",suzuki-grandvitara,info,grandvitara,14,18,1,0.0,0,1,0,1,0,0,11,0.42105263157894735,1,registrar-servers.com,0
+suzuki-grenoble.info,"['dns107.ovh.net', 'ns107.ovh.net']",suzuki-grenoble,info,grenoble,12,15,1,0.0,0,1,0,0,0,0,8,0.5714285714285714,1,ovh.net,0
+suzuki-hospital.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",suzuki-hospital,info,hospital,11,15,1,0.0,0,1,0,0,0,0,8,0.5142857142857142,1,value-domain.com,0
+suzuki-iin.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzuki-iin,info,iin,9,10,1,0.0,0,1,0,0,0,0,3,0.5714285714285714,1,ne.jp,0
+suzuki-jimny.info,"['ns5.kasserver.com', 'ns6.kasserver.com']",suzuki-jimny,info,jimny,10,12,1,0.0,0,1,0,1,0,0,5,0.5217391304347826,1,kasserver.com,0
+suzuki-katana.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",suzuki-katana,info,katana,10,13,1,0.0,0,1,0,0,0,0,6,0.5,1,muumuu-domain.com,0
+suzuki-kensetsu.info,['prvh1064.presinet.ne.jp'],suzuki-kensetsu,info,kensetsu,12,15,1,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,ne.jp,0
+suzuki-mokuzai.info,"['ns8.wixdns.net', 'ns9.wixdns.net']",suzuki-mokuzai,info,mokuzai,9,14,1,0.0,0,1,0,0,0,0,7,0.48,1,wixdns.net,0
+suzuki-motorcycles.info,"['sns121.websitewelcome.com', 'sns122.websitewelcome.com']",suzuki-motorcycles,info,motorcycles,15,18,1,0.0,0,1,0,0,0,0,11,0.5263157894736842,1,websitewelcome.com,0
+suzuki-naika-clinic.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-naika-clinic,info,naika clinic,14,19,2,0.0,0,1,0,0,0,0,11,0.42105263157894735,1,wixdns.net,0
+suzuki-naika.info,"['ns1.xserver.jp', 'ns2.xserver.jp']",suzuki-naika,info,naika,9,12,1,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,xserver.jp,0
+suzuki-new-model.info,"['ns-1237.awsdns-26.org', 'ns-1716.awsdns-22.co.uk', 'ns-296.awsdns-37.com', 'ns-738.awsdns-28.net']",suzuki-new-model,info,new model,12,16,2,0.0,0,1,0,0,1,0,8,0.46153846153846156,1,awsdns-26.org,0
+suzuki-piano.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzuki-piano,info,piano,10,12,1,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,lolipop.jp,0
+suzuki-sachsen.info,"['docks13.rzone.de', 'shades16.rzone.de']",suzuki-sachsen,info,sachsen,10,14,1,0.0,0,1,0,0,0,0,7,0.48,1,rzone.de,0
+suzuki-seikeigeka.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-seikeigeka,info,seikeigeka,12,17,1,0.0,0,1,0,0,0,0,10,0.43243243243243246,1,wixdns.net,0
+suzuki-sekkotsuin.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzuki-sekkotsuin,info,sekkotsuin,12,17,1,0.0,0,1,0,0,0,0,10,0.43243243243243246,1,lolipop.jp,0
+suzuki-shika-iin.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-shika-iin,info,shika iin,10,16,2,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,wixdns.net,0
+suzuki-shika.info,"['dns0.heteml.jp', 'dns1.heteml.jp']",suzuki-shika,info,shika,8,12,1,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,heteml.jp,0
+suzuki-shun1.info,"['ns1.xserver.jp', 'ns2.xserver.jp', 'ns3.xserver.jp', 'ns4.xserver.jp', 'ns5.xserver.jp']",suzuki-shun1,info,shun,8,12,1,0.08333333333333333,0,1,0,0,0,0,4,0.5217391304347826,1,xserver.jp,0
+suzuki-shunichi.info,"['ns1.xserver.jp', 'ns2.xserver.jp', 'ns3.xserver.jp', 'ns4.xserver.jp', 'ns5.xserver.jp']",suzuki-shunichi,info,shunichi,9,15,1,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,xserver.jp,0
+suzuki-sika.info,"['ns6.wixdns.net', 'ns7.wixdns.net']",suzuki-sika,info,sika,8,11,1,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,wixdns.net,0
+suzuki-sr.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzuki-sr,info,sr,8,9,1,0.0,0,1,0,0,0,0,2,0.6,1,ne.jp,0
+suzuki-sw.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzuki-sw,info,sw,8,9,1,0.0,0,1,0,0,0,0,2,0.6,1,ne.jp,0
+suzuki-tatamiten.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-tatamiten,info,tatamiten,12,16,1,0.0,0,1,0,0,0,0,9,0.5,1,wixdns.net,0
+suzuki-tax.info,"['ns-1429.awsdns-50.org', 'ns-1729.awsdns-24.co.uk', 'ns-59.awsdns-07.com', 'ns-828.awsdns-39.net']",suzuki-tax,info,tax,9,10,1,0.0,0,1,0,0,0,0,3,0.5714285714285714,1,awsdns-50.org,0
+suzuki-tokuhisa.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzuki-tokuhisa,info,tokuhisa,10,15,1,0.0,0,1,0,0,0,0,8,0.5142857142857142,1,ne.jp,0
+suzuki-zeirishi.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzuki-zeirishi,info,zeirishi,11,15,1,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,wixdns.net,0
+suzuki.info,"['ns1.sedoparking.com', 'ns2.sedoparking.com']",suzuki,info,,6,6,0,0.0,0,1,0,0,0,1,0,0.6666666666666666,1,sedoparking.com,1
+suzuki.zone,"['ns.amessage.de', 'ns.amessage.eu', 'ns.p7m.eu']",suzuki,zone,,6,6,0,0.0,0,1,0,0,0,1,0,0.6666666666666666,1,amessage.de,0
+suzuki4dfc.info,"['darl.ns.cloudflare.com', 'rosa.ns.cloudflare.com']",suzuki4dfc,info,dfc,10,10,0,0.1,0,1,0,0,0,0,3,0.5454545454545454,1,cloudflare.com,0
+suzukiaal.info,"['ns11.domaincontrol.com', 'ns12.domaincontrol.com']",suzukiaal,info,aal,9,9,0,0.0,0,1,0,0,0,0,3,0.5714285714285714,1,domaincontrol.com,0
+suzukiacademyofstrings.info,"['ns77.domaincontrol.com', 'ns78.domaincontrol.com']",suzukiacademyofstrings,info,academyofstrings,18,22,0,0.0,0,1,0,0,0,0,16,0.37209302325581395,1,domaincontrol.com,0
+suzukiakio.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",suzukiakio,info,akio,9,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,muumuu-domain.com,0
+suzukialkatresz.info,"['ns1.dotroll.com', 'ns2.dotroll.com']",suzukialkatresz,info,alkatresz,13,15,0,0.0,0,1,0,0,0,0,9,0.5,1,dotroll.com,0
+suzukibali.info,"['ns1.dns-expired.com', 'ns2.dns-expired.com']",suzukibali,info,bali,9,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,dns-expired.com,0
+suzukibogor.info,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",suzukibogor,info,bogor,10,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,dns-parking.com,1
+suzukicamera.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",suzukicamera,info,camera,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,registrar-servers.com,0
+suzukicars.info,"['ns1.rasamotor.co', 'ns2.rasamotor.co']",suzukicars,info,cars,10,10,0,0.0,0,1,0,0,1,0,4,0.5454545454545454,1,rasamotor.co,0
+suzukiclinic.info,"['ns-1287.awsdns-32.org', 'ns-1718.awsdns-22.co.uk', 'ns-497.awsdns-62.com', 'ns-997.awsdns-60.net']",suzukiclinic,info,clinic,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,awsdns-32.org,0
+suzukicoffee.info,"['ns1.webserver.sg', 'ns2.webserver.sg', 'ns3.webserver.sg']",suzukicoffee,info,coffee,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,webserver.sg,0
+suzukiconnect.info,"['ns103.name.cloud.ibm.com', 'ns196.name.cloud.ibm.com']",suzukiconnect,info,connect,11,13,0,0.0,0,1,0,0,0,0,7,0.48,1,ibm.com,0
+suzukicycles.info,"['ns3.worldnic.com', 'ns4.worldnic.com']",suzukicycles,info,cycles,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,worldnic.com,0
+suzukidc.info,"['ns1.xserver.jp', 'ns2.xserver.jp', 'ns3.xserver.jp']",suzukidc,info,dc,8,8,0,0.0,0,1,0,0,0,0,2,0.6,1,xserver.jp,0
+suzukiev.info,"['ns3.afternic.com', 'ns4.afternic.com']",suzukiev,info,ev,8,8,0,0.0,0,1,0,0,0,0,2,0.6,1,afternic.com,1
+suzukif.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",suzukif,info,f,7,7,0,0.0,0,1,0,0,0,0,1,0.631578947368421,1,dnsv.jp,0
+suzukifinance.info,"['ns2.lloydstsb.co.uk', 'ns4.lloydstsb.com', 'ns5.lloydstsb.net', 'ns6.lloydsbanking.co.uk']",suzukifinance,info,finance,11,13,0,0.0,0,1,0,0,1,0,7,0.48,1,lloydstsb.co.uk,0
+suzukiflotta.info,"['ns1.sybell.hu', 'ns2.sybell.hu']",suzukiflotta,info,flotta,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,sybell.hu,0
+suzukiflute.info,"['ns23.domaincontrol.com', 'ns24.domaincontrol.com']",suzukiflute,info,flute,9,11,0,0.0,0,1,0,0,0,0,5,0.5625,1,domaincontrol.com,0
+suzukifs.info,"['gns5.ally.com', 'gns6.ally.com', 'gns7.ally.com', 'gns8.ally.com']",suzukifs,info,fs,8,8,0,0.0,0,1,0,0,0,0,2,0.6,1,ally.com,0
+suzukiganka.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzukiganka,info,ganka,9,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,lolipop.jp,0
+suzukiglobal.info,"['ns-cloud-c1.googledomains.com', 'ns-cloud-c2.googledomains.com', 'ns-cloud-c3.googledomains.com', 'ns-cloud-c4.googledomains.com']",suzukiglobal,info,global,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,googledomains.com,0
+suzukigumi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzukigumi,info,gumi,8,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,ne.jp,0
+suzukiharuka.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzukiharuka,info,haruka,8,12,0,0.0,0,1,0,0,0,0,6,0.5454545454545454,1,ne.jp,0
+suzukihustler.info,"['ns1020.ui-dns.biz', 'ns1029.ui-dns.org', 'ns1068.ui-dns.de', 'ns1083.ui-dns.com']",suzukihustler,info,hustler,10,13,0,0.0,0,1,0,0,0,0,7,0.5294117647058824,1,ui-dns.biz,0
+suzukiindustry.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzukiindustry,info,industry,11,14,0,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,lolipop.jp,0
+suzukikaikei.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzukikaikei,info,kaikei,9,12,0,0.0,0,1,0,0,0,0,6,0.5,1,wixdns.net,0
+suzukilab.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",suzukilab,info,lab,9,9,0,0.0,0,1,0,0,0,0,3,0.5714285714285714,1,dnsv.jp,0
+suzukilatex.info,"['dns01.gmoserver.jp', 'dns02.gmoserver.jp']",suzukilatex,info,latex,10,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,gmoserver.jp,0
+suzukilombok.info,"['ns1.rumahweb.com', 'ns2.rumahweb.com', 'ns3.rumahweb.net', 'ns4.rumahweb.net']",suzukilombok,info,lombok,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,rumahweb.com,0
+suzukimarine.info,"['ns3.worldnic.com', 'ns4.worldnic.com']",suzukimarine,info,marine,10,12,0,0.0,0,1,0,0,0,0,6,0.5,1,worldnic.com,0
+suzukimf.info,"['ns1027.ui-dns.biz', 'ns1077.ui-dns.org', 'ns1086.ui-dns.com', 'ns1115.ui-dns.de']",suzukimf,info,mf,8,8,0,0.0,0,1,0,0,0,0,2,0.6,1,ui-dns.biz,0
+suzukimiki.info,"['dns01.gmoserver.jp', 'dns02.gmoserver.jp']",suzukimiki,info,miki,8,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,gmoserver.jp,0
+suzukimiyako.info,"['ns1.minibird.jp', 'ns2.minibird.jp', 'ns3.minibird.jp']",suzukimiyako,info,miyako,9,12,0,0.0,0,1,0,0,0,0,6,0.5,1,minibird.jp,0
+suzukimobil.info,"['ns1.niagahoster.com', 'ns2.niagahoster.com']",suzukimobil,info,mobil,10,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,niagahoster.com,0
+suzukimotorcycle.info,"['ns-1050.awsdns-03.org', 'ns-1742.awsdns-25.co.uk', 'ns-436.awsdns-54.com', 'ns-811.awsdns-37.net']",suzukimotorcycle,info,motorcycle,14,16,0,0.0,0,1,0,0,0,0,10,0.5405405405405406,1,awsdns-03.org,0
+suzukimusicdallas.info,"['ns17.domaincontrol.com', 'ns18.domaincontrol.com']",suzukimusicdallas,info,musicdallas,14,17,0,0.0,0,1,0,0,0,0,11,0.47368421052631576,1,domaincontrol.com,0
+suzukin.info,"['ns-cloud-d1.googledomains.com', 'ns-cloud-d2.googledomains.com', 'ns-cloud-d3.googledomains.com', 'ns-cloud-d4.googledomains.com']",suzukin,info,n,7,7,0,0.0,0,1,0,0,0,0,1,0.631578947368421,1,googledomains.com,0
+suzukinaika.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzukinaika,info,naika,9,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,lolipop.jp,0
+suzukinjsbandung.info,"['ns1.niagahoster.com', 'ns2.niagahoster.com']",suzukinjsbandung,info,njsbandung,12,16,0,0.0,0,1,0,0,0,0,10,0.43243243243243246,1,niagahoster.com,0
+suzukino-shigetaka.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzukino-shigetaka,info,no shigetaka,13,18,1,0.0,0,1,0,0,0,0,11,0.42105263157894735,1,lolipop.jp,0
+suzukiofwesterville.info,"['guss.ns.cloudflare.com', 'roxy.ns.cloudflare.com']",suzukiofwesterville,info,ofwesterville,15,19,0,0.0,0,1,0,0,0,0,13,0.4,1,cloudflare.com,0
+suzukioutboard.info,"['ns39.worldnic.com', 'ns40.worldnic.com']",suzukioutboard,info,outboard,11,14,0,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,worldnic.com,0
+suzukipaint.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzukipaint,info,paint,10,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,wixdns.net,0
+suzukipakistan.info,"['ns05.domaincontrol.com', 'ns06.domaincontrol.com']",suzukipakistan,info,pakistan,12,14,0,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,domaincontrol.com,0
+suzukipartsstore.info,"['ns33.domaincontrol.com', 'ns34.domaincontrol.com']",suzukipartsstore,info,partsstore,13,16,0,0.0,0,1,0,0,0,0,10,0.43243243243243246,1,domaincontrol.com,0
+suzukipg.info,"['wesley.ns.cloudflare.com', 'zita.ns.cloudflare.com']",suzukipg,info,pg,8,8,0,0.0,0,1,0,0,0,0,2,0.6,1,cloudflare.com,0
+suzukipiano.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzukipiano,info,piano,10,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,wixdns.net,0
+suzukiportal.info,"['ns1.netway.co.th', 'ns2.netway.co.th']",suzukiportal,info,portal,10,12,0,0.0,0,1,0,0,0,0,6,0.5454545454545454,1,co.th,0
+suzukirentacar.info,"['ns1.xserver.jp', 'ns2.xserver.jp', 'ns3.xserver.jp', 'ns4.xserver.jp', 'ns5.xserver.jp']",suzukirentacar,info,rentacar,12,14,0,0.0,0,1,0,0,0,0,8,0.5142857142857142,1,xserver.jp,0
+suzukis.info,"['dns01.muumuu-domain.com', 'dns02.muumuu-domain.com']",suzukis,info,s,7,7,0,0.0,0,1,0,0,0,0,1,0.631578947368421,1,muumuu-domain.com,0
+suzukisan.info,"['ns-1003.awsdns-61.net', 'ns-1346.awsdns-40.org', 'ns-1821.awsdns-35.co.uk', 'ns-25.awsdns-03.com']",suzukisan,info,san,9,9,0,0.0,0,1,0,0,0,0,3,0.5714285714285714,1,awsdns-61.net,0
+suzukisangyou215.info,"['01.dnsv.jp', '02.dnsv.jp', '03.dnsv.jp', '04.dnsv.jp']",suzukisangyou215,info,sangyou,12,16,0,0.1875,0,1,0,0,0,0,7,0.43243243243243246,1,dnsv.jp,0
+suzukisarashi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzukisarashi,info,sarashi,9,13,0,0.0,0,1,0,0,0,0,7,0.48,1,ne.jp,0
+suzukischool.info,"['ns4.wixdns.net', 'ns5.wixdns.net']",suzukischool,info,school,9,12,0,0.0,0,1,0,0,0,0,6,0.5,1,wixdns.net,0
+suzukiseikei.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzukiseikei,info,seikei,8,12,0,0.0,0,1,0,0,0,0,6,0.5,1,lolipop.jp,0
+suzukisemarang.info,"['dns1.namecheaphosting.com', 'dns2.namecheaphosting.com']",suzukisemarang,info,semarang,11,14,0,0.0,0,1,0,0,0,0,8,0.46153846153846156,1,namecheaphosting.com,0
+suzukiservice.info,"['ns1.netway.co.th', 'ns2.netway.co.th']",suzukiservice,info,service,10,13,0,0.0,0,1,0,0,1,0,7,0.5294117647058824,1,co.th,0
+suzukisetsubi.info,"['ns03.domainserver.ne.jp', 'ns04.domainserver.ne.jp']",suzukisetsubi,info,setsubi,8,13,0,0.0,0,1,0,0,0,0,7,0.48,1,ne.jp,0
+suzukishiho.info,"['ns-rs1.gmoserver.jp', 'ns-rs2.gmoserver.jp']",suzukishiho,info,shiho,9,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,gmoserver.jp,0
+suzukishika.info,"['ns1.value-domain.com', 'ns2.value-domain.com']",suzukishika,info,shika,8,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,value-domain.com,0
+suzukishinbunten.info,"['ns12.wixdns.net', 'ns13.wixdns.net']",suzukishinbunten,info,shinbunten,12,16,0,0.0,0,1,0,0,0,0,10,0.43243243243243246,1,wixdns.net,0
+suzukishuichi.info,"['ns1.dns.ne.jp', 'ns2.dns.ne.jp']",suzukishuichi,info,shuichi,8,13,0,0.0,0,1,0,0,0,0,7,0.48,1,ne.jp,0
+suzukisika.info,"['ns1.xserver.jp', 'ns2.xserver.jp', 'ns3.xserver.jp', 'ns4.xserver.jp', 'ns5.xserver.jp']",suzukisika,info,sika,8,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,xserver.jp,0
+suzukisolo.info,"['ns1.ponorogoweb.com', 'ns2.ponorogoweb.com']",suzukisolo,info,solo,9,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,ponorogoweb.com,0
+suzukistage.info,"['ns05.domaincontrol.com', 'ns06.domaincontrol.com']",suzukistage,info,stage,9,11,0,0.0,0,1,0,0,0,0,5,0.5625,1,domaincontrol.com,0
+suzukistellenbosch.info,"['dns1.registrar-servers.com', 'dns2.registrar-servers.com']",suzukistellenbosch,info,stellenbosch,14,18,0,0.0,0,1,0,0,0,0,12,0.5128205128205128,1,registrar-servers.com,0
+suzukisv1000.info,"['ns1.badgerdns.com', 'ns2.badgerdns.com']",suzukisv1000,info,sv,9,12,0,0.3333333333333333,0,1,0,0,0,0,2,0.5,1,badgerdns.com,0
+suzukitangerang.info,"['ns1.dns-parking.com', 'ns2.dns-parking.com']",suzukitangerang,info,tangerang,13,15,0,0.0,0,1,0,0,0,0,9,0.5,1,dns-parking.com,1
+suzukitomoko.info,"['ns1.xserver.jp', 'ns2.xserver.jp', 'ns3.xserver.jp', 'ns4.xserver.jp', 'ns5.xserver.jp']",suzukitomoko,info,tomoko,9,12,0,0.0,0,1,0,0,0,0,6,0.5,1,xserver.jp,0
+suzukitsmotorcycleparts.info,"['ns1.suzukitsmotorcycleparts.info', 'ns2.suzukitsmotorcycleparts.info']",suzukitsmotorcycleparts,info,tsmotorcycleparts,18,23,0,0.0,0,1,0,0,0,0,17,0.45454545454545453,1,suzukitsmotorcycleparts.info,0
+suzukivungtau.info,"['ns-a1.tenten.vn', 'ns-a2.tenten.vn', 'ns-a3.tenten.vn']",suzukivungtau,info,vungtau,10,13,0,0.0,0,1,0,0,0,0,7,0.48,1,tenten.vn,0
+suzukiya.info,"['launch1.spaceship.net', 'launch2.spaceship.net']",suzukiya,info,ya,8,8,0,0.0,0,1,0,0,0,0,2,0.6,1,spaceship.net,0
+suzukiyoko.info,"['uns01.lolipop.jp', 'uns02.lolipop.jp']",suzukiyoko,info,yoko,9,10,0,0.0,0,1,0,0,0,0,4,0.5454545454545454,1,lolipop.jp,0
+suzukiyui.info,"['ns1.star-domain.jp', 'ns2.star-domain.jp', 'ns3.star-domain.jp']",suzukiyui,info,yui,8,9,0,0.0,0,1,0,0,0,0,3,0.5714285714285714,1,star-domain.jp,0
+suzukiyuuka.info,"['ns-cloud-a1.googledomains.com', 'ns-cloud-a2.googledomains.com', 'ns-cloud-a3.googledomains.com', 'ns-cloud-a4.googledomains.com']",suzukiyuuka,info,yuuka,7,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,googledomains.com,0
+suzukizouen.info,"['01.dnsv.jp', '02.dnsv.jp']",suzukizouen,info,zouen,9,11,0,0.0,0,1,0,0,0,0,5,0.5217391304347826,1,dnsv.jp,0
