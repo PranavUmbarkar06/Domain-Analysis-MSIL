@@ -1,0 +1,56 @@
+{
+  "app.py": {
+    "mtime": 1748845622.0,
+    "seen": 1796628684.353919,
+    "ast_hash": "2cec44a3bd89414e5296aa8db4066111",
+    "semantic_hash": "2cec44a3bd89414e5296aa8db4066111"
+  },
+  "trial.py": {
+    "mtime": 1748929766.0,
+    "seen": 1796628684.353919,
+    "ast_hash": "f0c5cd4745f4460d0e0e34a00ecdd4e5",
+    "semantic_hash": "f0c5cd4745f4460d0e0e34a00ecdd4e5"
+  },
+  "DOMAINS/domains.txt": {
+    "mtime": 1749106304.0,
+    "seen": 1796628684.353919,
+    "ast_hash": "02ffe158cf2b5e24a8ef308f07843d74",
+    "semantic_hash": "02ffe158cf2b5e24a8ef308f07843d74"
+  },
+  "DOMAINS/trial.txt": {
+    "mtime": 1749106354.0,
+    "seen": 1796628684.353919,
+    "ast_hash": "905fc545889017d4c08aa2939688128d",
+    "semantic_hash": "905fc545889017d4c08aa2939688128d"
+  },
+  "pncoutput.txt": {
+    "mtime": 1748948614.0,
+    "seen": 1796628684.353919,
+    "ast_hash": "51fbd1cab24637d764bdedc740ef9892",
+    "semantic_hash": "51fbd1cab24637d764bdedc740ef9892"
+  },
+  "artifacts/calibration.png": {
+    "mtime": 1796575632.9210746,
+    "seen": 1796628684.353919,
+    "ast_hash": "1854f905c13c01010ffd698d73e2dcc3",
+    "semantic_hash": "1854f905c13c01010ffd698d73e2dcc3"
+  },
+  "artifacts/coefficients.png": {
+    "mtime": 1796575632.1614747,
+    "seen": 1796628684.353919,
+    "ast_hash": "624fc0175c727c1fbfa21be3cf147d15",
+    "semantic_hash": "624fc0175c727c1fbfa21be3cf147d15"
+  },
+  "artifacts/confusion_matrix.png": {
+    "mtime": 1796575632.6870637,
+    "seen": 1796628684.353919,
+    "ast_hash": "538cfa64f9b985ffaf0f01b04c606b48",
+    "semantic_hash": "538cfa64f9b985ffaf0f01b04c606b48"
+  },
+  "artifacts/old_vs_new.png": {
+    "mtime": 1796575633.2235315,
+    "seen": 1796628684.353919,
+    "ast_hash": "d3fd8d07d28379e37ad0b956d2aed478",
+    "semantic_hash": "d3fd8d07d28379e37ad0b956d2aed478"
+  }
+}
